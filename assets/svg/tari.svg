@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ilustrasi placeholder penari tradisional">
+  <rect width="800" height="600" fill="#f2e7cd"/>
+  <circle cx="400" cy="180" r="46" fill="#7c2128"/>
+  <path d="M400 226l-90 160h180z" fill="#7c2128"/>
+  <path d="M400 226l-60 110h120z" fill="#c99a2e" opacity="0.85"/>
+  <path d="M330 250q-120 30-150 110" stroke="#7c2128" stroke-width="16" stroke-linecap="round" fill="none"/>
+  <path d="M470 250q120 30 150 110" stroke="#7c2128" stroke-width="16" stroke-linecap="round" fill="none"/>
+  <path d="M170 330l70-40-10 80z" fill="#fffdf8" stroke="#c99a2e" stroke-width="5"/>
+  <path d="M630 330l-70-40 10 80z" fill="#fffdf8" stroke="#c99a2e" stroke-width="5"/>
+  <path d="M380 386v90M420 386v90" stroke="#7c2128" stroke-width="18" stroke-linecap="round"/>
+  <path d="M380 470l-50 70M420 470l50 70" stroke="#241f1c" stroke-width="14" stroke-linecap="round"/>
+  <text x="400" y="80" text-anchor="middle" font-family="sans-serif" font-size="34" font-weight="bold" fill="#7c2128">Kesenian Tradisional</text>
+  <text x="400" y="575" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#5c534e">Ilustrasi placeholder buatan Kelompok 2 — ganti dengan foto asli berlisensi</text>
+</svg>

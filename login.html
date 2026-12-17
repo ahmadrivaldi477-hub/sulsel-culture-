@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masuk — Sulsel Culture AI Explorer</title>
+  <meta name="description" content="Masuk ke Sulsel Culture AI Explorer sebagai pengunjung.">
+  <link rel="icon" type="image/svg+xml" href="assets/svg/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css?v=20261127a">
+  <link rel="stylesheet" href="css/components.css?v=20261127a">
+  <link rel="stylesheet" href="css/page.css?v=20261127a">
+  <link rel="stylesheet" href="css/feature.css?v=20261127a">
+  <style>
+    /* ---- Login page overrides ---- */
+    body { background: linear-gradient(135deg,#5e161c 0%,#8b4513 50%,#5e161c 100%); min-height:100vh; }
+    .login-wrap {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1rem;
+    }
+    .login-box {
+      background: #fffdf8;
+      border-radius: 1.2rem;
+      box-shadow: 0 8px 48px rgba(0,0,0,0.35);
+      width: 100%;
+      max-width: 440px;
+      overflow: hidden;
+    }
+    .login-top {
+      background: linear-gradient(120deg,#5e161c,#8b2020);
+      padding: 2.2rem 2rem 1.6rem;
+      text-align: center;
+      color: #fffdf8;
+    }
+    .login-top .lontara-char { font-family: var(--font-lontara,'serif'); font-size: 2.4rem; display:block; margin-bottom:.4rem; opacity:.85; }
+    .login-top h1 { font-size: 1.5rem; margin:0 0 .3rem; color:#fffdf8; }
+    .login-top p { font-size:.85rem; opacity:.8; margin:0; }
+    .login-body { padding: 1.8rem 2rem 2rem; }
+
+    /* session box shown when already logged in */
+    .login-session {
+      background: #f0f7f0;
+      border: 1px solid #c3e0c3;
+      border-radius: .6rem;
+      padding: 1rem 1.1rem;
+      margin-bottom: 1.2rem;
+      font-size: .9rem;
+    }
+
+    /* Google button */
+    .btn-google {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: .7rem;
+      width: 100%;
+      padding: .7rem 1rem;
+      background: #fff;
+      border: 1.5px solid #d1d5db;
+      border-radius: .55rem;
+      font-family: var(--font-body);
+      font-size: .95rem;
+      font-weight: 600;
+      color: #3c4043;
+      cursor: pointer;
+      transition: background .15s, box-shadow .15s;
+      margin-bottom: 1rem;
+    }
+    .btn-google:hover { background:#f8f9fa; box-shadow:0 2px 8px rgba(0,0,0,.12); }
+    .btn-google svg { width:20px; height:20px; flex-shrink:0; }
+
+    .divider { display:flex; align-items:center; gap:.8rem; color:#9ca3af; font-size:.8rem; margin:.8rem 0 1rem; }
+    .divider::before,.divider::after { content:''; flex:1; height:1px; background:#e5e7eb; }
+
+    .help-text { font-size:.8rem; color:#6b7280; margin-top:.5rem; }
+    .error-text { color:#dc2626; font-size:.82rem; }
+  </style>
+</head>
+<body data-page="login">
+
+  <a class="skip-link" href="#login-main">Langsung ke konten utama</a>
+
+  <div class="login-wrap" id="login-main">
+    <div class="login-box" role="main">
+
+      <!-- TOP HEADER -->
+      <div class="login-top">
+        <span class="lontara-char" aria-hidden="true">ᨔᨘᨒᨓᨙᨔᨗ</span>
+        <h1>Sulsel Culture AI Explorer</h1>
+        <p>Masuk untuk menikmati pengalaman yang lebih personal</p>
+      </div>
+
+      <div class="login-body">
+
+        <!-- SESI AKTIF (tampil bila sudah login) -->
+        <div class="login-session" id="session-box" hidden>
+          <p style="margin:0 0 .6rem">
+            Anda sudah masuk sebagai <strong id="session-name"></strong>
+            (<span id="session-role"></span>).
+          </p>
+          <div style="display:flex;gap:.5rem;flex-wrap:wrap;">
+            <a class="btn btn--outline btn--sm" href="index.html">Lanjut menjelajah</a>
+            <button class="btn btn--danger btn--sm" type="button" id="logout-btn">Keluar</button>
+          </div>
+        </div>
+
+        <!-- TOMBOL GOOGLE -->
+        <button class="btn-google" id="btn-google" type="button">
+          <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9 3.2l6.7-6.7C35.8 2.5 30.2 0 24 0 14.7 0 6.7 5.5 2.6 13.5l7.8 6C12.5 13 17.8 9.5 24 9.5z"/>
+            <path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h12.7c-.6 3-2.3 5.5-4.8 7.2l7.5 5.8c4.4-4 7.1-10 7.1-17z"/>
+            <path fill="#FBBC05" d="M10.4 28.5A14.6 14.6 0 0 1 9.5 24c0-1.6.3-3.1.9-4.5L2.6 13.5A23.9 23.9 0 0 0 0 24c0 3.8.9 7.4 2.6 10.5l7.8-6z"/>
+            <path fill="#34A853" d="M24 48c6.2 0 11.4-2 15.2-5.5l-7.5-5.8c-2 1.4-4.6 2.3-7.7 2.3-6.2 0-11.5-4.2-13.4-9.9l-7.8 6C6.7 42.5 14.7 48 24 48z"/>
+            <path fill="none" d="M0 0h48v48H0z"/>
+          </svg>
+          Lanjutkan dengan Google
+        </button>
+
+        <div class="divider">atau</div>
+
+        <!-- FORM PENGUNJUNG (EMAIL + KATA SANDI) -->
+        <form id="public-form" novalidate>
+          <div class="field">
+            <label class="label" for="public-email">Email</label>
+            <input class="input" id="public-email" name="email" type="email"
+                   autocomplete="email" placeholder="nama@contoh.com">
+          </div>
+          <div class="field">
+            <label class="label" for="public-password">Kata sandi</label>
+            <input class="input" id="public-password" name="password" type="password"
+                   autocomplete="current-password" minlength="6" required
+                   placeholder="Minimal 6 karakter">
+          </div>
+          <p class="error-text" id="public-error" hidden></p>
+          <button class="btn btn--primary" type="submit" style="width:100%;margin-top:.4rem;">
+            Masuk
+          </button>
+        </form>
+        <p class="help-text">
+          Kata sandi wajib diisi, minimal 6 karakter.
+          Tidak ingin daftar? <a href="index.html?guest=1">Lanjut tanpa akun</a>.
+        </p>
+
+      </div><!-- /login-body -->
+    </div><!-- /login-box -->
+  </div>
+
+  <script src="js/config.js?v=20261127a"></script>
+  <script src="js/db.js?v=20261127a"></script>
+  <script src="js/ui.js?v=20261127a"></script>
+  <script src="js/login.js?v=20261127a"></script>
+</body>
+</html>

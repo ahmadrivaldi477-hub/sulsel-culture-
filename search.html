@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pencarian Lanjutan — Sulsel Culture AI Explorer</title>
+  <meta name="description" content="Cari entri budaya, warisan, dan media Sulawesi Selatan berdasarkan kata kunci, kategori, daerah, dan jenis media.">
+  <link rel="icon" type="image/svg+xml" href="assets/svg/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/base.css?v=20261127a">
+  <link rel="stylesheet" href="css/components.css?v=20261127a">
+  <link rel="stylesheet" href="css/page.css?v=20261127a">
+</head>
+<body data-page="search">
+
+  <a class="skip-link" href="#main-content">Langsung ke konten utama</a>
+
+  <div id="main-nav"></div>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Lokasi halaman">
+      <ol>
+        <li><a href="index.html">Beranda</a></li>
+        <li><span aria-current="page">Pencarian</span></li>
+      </ol>
+    </nav>
+
+    <div class="page-head">
+      <h1>Pencarian Lanjutan</h1>
+      <p class="text-soft">
+        Cari di seluruh entri budaya, warisan, dan media — hasil diurutkan
+        berdasarkan kecocokan kata kunci. Filter tersimpan di URL sehingga
+        hasil pencarian bisa dibagikan.
+      </p>
+    </div>
+
+    <form class="filter-bar" id="search-form" role="search">
+      <label class="visually-hidden" for="q-input">Kata kunci</label>
+      <input class="input" type="search" id="q-input" placeholder="Kata kunci… mis. pakarena" style="min-width:220px">
+
+      <label class="visually-hidden" for="category-select">Kategori</label>
+      <select class="select" id="category-select" aria-label="Filter kategori"></select>
+
+      <label class="visually-hidden" for="region-select">Daerah</label>
+      <select class="select" id="region-select" aria-label="Filter daerah"></select>
+
+      <label class="visually-hidden" for="type-select">Jenis</label>
+      <select class="select" id="type-select" aria-label="Jenis hasil">
+        <option value="all">Semua jenis</option>
+        <option value="cultures">Entri budaya</option>
+        <option value="heritage">Warisan</option>
+        <option value="image">Media: foto</option>
+        <option value="video">Media: video</option>
+        <option value="audio">Media: audio</option>
+      </select>
+
+      <button class="btn btn--primary" type="submit">Cari</button>
+    </form>
+
+    <p class="result-count" id="result-count" role="status"></p>
+
+    <div class="result-list" id="result-list"></div>
+
+    <div class="empty-state" id="empty-state" hidden>
+      <h3>Tidak ada hasil — jangan menyerah! 😊</h3>
+      <p id="empty-message"></p>
+      <div class="chip-row" style="justify-content:center" id="suggestion-chips"></div>
+    </div>
+  </main>
+
+  <div id="main-footer"></div>
+
+  <script src="js/config.js?v=20261127a"></script>
+  <script src="js/db.js?v=20261127a"></script>
+  <script src="js/ui.js?v=20261127a"></script>
+  <script src="js/search.js?v=20261127a"></script>
+</body>
+</html>

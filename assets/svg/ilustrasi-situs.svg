@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ilustrasi skematis situs batu megalitik, bukan foto lokasi">
+  <rect width="800" height="600" fill="#f4e9d2"/>
+  <circle cx="640" cy="120" r="55" fill="#e7ce8f"/>
+  <path d="M0 460q180-40 380 0t420-25v165H0z" fill="#d8c49b"/>
+  <g fill="#5e161c">
+    <rect x="235" y="330" width="46" height="170"/>
+    <rect x="510" y="330" width="46" height="170"/>
+    <path d="M180 330q220-70 440 0l-18 48q-200-55-404 0z"/>
+  </g>
+  <g fill="#8b2020">
+    <path d="M315 480l60-130 60 130z"/>
+    <rect x="610" y="400" width="36" height="100"/>
+  </g>
+  <g fill="#c99a2e"><rect x="150" y="470" width="70" height="26" rx="10"/><rect x="570" y="470" width="90" height="26" rx="10"/></g>
+  <text x="24" y="574" font-family="sans-serif" font-size="22" font-weight="700" fill="#5e161c" opacity="0.72">ILUSTRASI · BUKAN FOTO</text>
+</svg>

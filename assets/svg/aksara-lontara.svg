@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ilustrasi lembar naskah dengan aksara Lontara">
+  <rect width="800" height="600" fill="#f2e7cd"/>
+  <rect x="120" y="60" width="560" height="470" rx="14" fill="#fffdf8" stroke="#c99a2e" stroke-width="5"/>
+  <rect x="146" y="86" width="508" height="418" rx="8" fill="none" stroke="#e4dac8" stroke-width="2"/>
+  <g stroke="#241f1c" stroke-width="6" stroke-linecap="round" fill="none">
+    <path d="M190 140v46q0 18 22 18t22-18v-46"/>
+    <path d="M282 140v46q0 18 22 18t22-18v-46"/>
+    <path d="M374 140v46q0 18 22 18t22-18v-46"/>
+    <path d="M466 140v46q0 18 22 18t22-18v-46"/>
+    <path d="M558 140v46q0 18 22 18t22-18v-46"/>
+
+    <path d="M190 240v46q0 18 22 18t22-18v-46"/>
+    <path d="M282 240v46q0 18 22 18t22-18v-46"/>
+    <path d="M374 240v46q0 18 22 18t22-18v-46"/>
+    <path d="M466 240v46q0 18 22 18t22-18v-46"/>
+    <path d="M558 240v46q0 18 22 18t22-18v-46"/>
+
+    <path d="M190 340v46q0 18 22 18t22-18v-46"/>
+    <path d="M282 340v46q0 18 22 18t22-18v-46"/>
+    <path d="M374 340v46q0 18 22 18t22-18v-46"/>
+    <path d="M466 340v46q0 18 22 18t22-18v-46"/>
+    <path d="M558 340v46q0 18 22 18t22-18v-46"/>
+  </g>
+  <g stroke="#a67c1e" stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M210 442h80M310 442h80M410 442h80M510 442h80"/>
+  </g>
+  <circle cx="620" cy="470" r="20" fill="none" stroke="#7c2128" stroke-width="5"/>
+  <path d="M612 470h16M620 462v16" stroke="#7c2128" stroke-width="4" stroke-linecap="round"/>
+  <text x="400" y="575" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="22" fill="#5c534e">Naskah aksara Lontara'</text>
+</svg>

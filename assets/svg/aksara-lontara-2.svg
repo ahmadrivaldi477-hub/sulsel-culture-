@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ilustrasi aksara Lontara varian Makassar pada latar marun">
+  <rect width="800" height="600" fill="#5e161c"/>
+  <rect x="36" y="36" width="728" height="528" rx="10" fill="none" stroke="#c99a2e" stroke-width="2" opacity="0.7"/>
+  <g stroke="#f2e7cd" stroke-width="7" stroke-linecap="round" fill="none">
+    <path d="M120 130v52q0 20 25 20t25-20v-52"/>
+    <path d="M220 130v52q0 20 25 20t25-20v-52"/>
+    <path d="M320 130v52q0 20 25 20t25-20v-52"/>
+    <path d="M420 130v52q0 20 25 20t25-20v-52"/>
+    <path d="M520 130v52q0 20 25 20t25-20v-52"/>
+    <path d="M620 130v52q0 20 25 20t25-20v-52"/>
+
+    <path d="M120 235v52q0 20 25 20t25-20v-52"/>
+    <path d="M220 235v52q0 20 25 20t25-20v-52"/>
+    <path d="M320 235v52q0 20 25 20t25-20v-52"/>
+    <path d="M420 235v52q0 20 25 20t25-20v-52"/>
+    <path d="M520 235v52q0 20 25 20t25-20v-52"/>
+    <path d="M620 235v52q0 20 25 20t25-20v-52"/>
+  </g>
+  <g stroke="#c99a2e" stroke-width="6" stroke-linecap="round" fill="none">
+    <path d="M120 350v44q0 18 22 18t22-18v-44"/>
+    <path d="M216 350v44q0 18 22 18t22-18v-44"/>
+    <path d="M312 350v44q0 18 22 18t22-18v-44"/>
+    <path d="M408 350v44q0 18 22 18t22-18v-44"/>
+    <path d="M504 350v44q0 18 22 18t22-18v-44"/>
+    <path d="M600 350v44q0 18 22 18t22-18v-44"/>
+    <path d="M696 350v44q0 18 22 18t22-18v-44"/>
+  </g>
+  <path d="M120 470h560" stroke="#f2e7cd" stroke-width="3" opacity="0.5" stroke-linecap="round"/>
+  <text x="400" y="522" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="24" fill="#f2e7cd">Lontara' Makassar</text>
+</svg>

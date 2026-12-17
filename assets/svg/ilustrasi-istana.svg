@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ilustrasi skematis istana, bukan foto lokasi">
+  <rect width="800" height="600" fill="#f4e9d2"/>
+  <circle cx="660" cy="115" r="55" fill="#e7ce8f"/>
+  <path d="M0 490q200-45 400 0t400-20v130H0z" fill="#d8c49b"/>
+  <g fill="#5e161c">
+    <path d="M110 300L400 170l290 130z"/>
+    <rect x="150" y="300" width="500" height="190"/>
+    <rect x="130" y="290" width="540" height="18"/>
+  </g>
+  <path d="M150 300L400 185l250 115z" fill="#8b2020"/>
+  <g fill="#c99a2e">
+    <rect x="185" y="335" width="42" height="155"/><rect x="290" y="335" width="42" height="155"/>
+    <rect x="395" y="335" width="42" height="155"/><rect x="500" y="335" width="42" height="155"/>
+    <rect x="605" y="335" width="42" height="155"/>
+  </g>
+  <path d="M365 490v-95a35 35 0 0 1 70 0v95z" fill="#f9f4ea"/>
+  <text x="24" y="574" font-family="sans-serif" font-size="22" font-weight="700" fill="#5e161c" opacity="0.72">ILUSTRASI · BUKAN FOTO</text>
+</svg>

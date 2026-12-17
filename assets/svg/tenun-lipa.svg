@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ilustrasi placeholder motif tenun Lipa Sabbe">
+  <rect width="800" height="600" fill="#f2e7cd"/>
+  <rect x="240" y="80" width="320" height="440" rx="8" fill="#7c2128"/>
+  <g fill="#c99a2e">
+    <rect x="270" y="110" width="60" height="380"/>
+    <rect x="470" y="110" width="60" height="380"/>
+  </g>
+  <g fill="#fffdf8">
+    <rect x="350" y="110" width="100" height="380" opacity="0.9"/>
+  </g>
+  <g fill="#7c2128">
+    <path d="M400 150l40 40-40 40-40-40z"/>
+    <path d="M400 270l40 40-40 40-40-40z"/>
+    <path d="M400 390l40 40-40 40-40-40z"/>
+    <path d="M300 210l25 25-25 25-25-25z"/>
+    <path d="M500 330l25 25-25 25-25-25z"/>
+    <path d="M300 450l25 25-25 25-25-25z"/>
+  </g>
+  <text x="400" y="40" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="bold" fill="#7c2128">Tenun Lipa' Sabbe</text>
+  <text x="400" y="570" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#5c534e">Ilustrasi placeholder buatan Kelompok 2 — ganti dengan foto asli berlisensi</text>
+</svg>

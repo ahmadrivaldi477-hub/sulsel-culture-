@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Warisan Budaya &amp; Peninggalan Sejarah — Sulsel Culture AI Explorer</title>
+  <meta name="description" content="Situs budaya, peninggalan sejarah, dan warisan tradisional Sulawesi Selatan beserta lokasi dan status pelestariannya.">
+  <link rel="icon" type="image/svg+xml" href="assets/svg/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/base.css?v=20261127a">
+  <link rel="stylesheet" href="css/components.css?v=20261127a">
+  <link rel="stylesheet" href="css/page.css?v=20261127a">
+</head>
+<body data-page="heritage">
+
+  <a class="skip-link" href="#main-content">Langsung ke konten utama</a>
+
+  <div id="main-nav"></div>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Lokasi halaman">
+      <ol>
+        <li><a href="index.html">Beranda</a></li>
+        <li><span aria-current="page">Warisan &amp; Peninggalan</span></li>
+      </ol>
+    </nav>
+
+    <div class="page-head">
+      <h1>Warisan Budaya &amp; Peninggalan Sejarah</h1>
+      <p class="text-soft">
+        Situs sejarah, situs prasejarah, perkampungan adat, dan warisan
+        takbenda Sulawesi Selatan — lengkap dengan lokasi, periode, dan
+        status pelestariannya bila tersedia.
+      </p>
+    </div>
+
+    <!-- Chip jenis warisan -->
+    <div class="chip-row" id="kind-chips" role="group" aria-label="Filter jenis warisan"></div>
+
+    <div class="filter-bar">
+      <label class="filter-label" for="region-filter">Daerah</label>
+      <select class="select" id="region-filter"></select>
+      <span class="result-count" id="result-count" role="status"></span>
+    </div>
+
+    <div class="card-grid" id="heritage-grid"></div>
+    <div class="empty-state" id="empty-state" hidden>
+      <h3>Belum ada warisan di sini</h3>
+      <p id="empty-message"></p>
+    </div>
+
+    <div id="pagination-host"></div>
+  </main>
+
+  <div id="main-footer"></div>
+
+  <script src="js/config.js?v=20261127a"></script>
+  <script src="js/db.js?v=20261127a"></script>
+  <script src="js/ui.js?v=20261127a"></script>
+  <script src="js/heritage.js?v=20261127a"></script>
+</body>
+</html>

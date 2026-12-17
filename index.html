@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sulsel Culture AI Explorer — Portal Budaya Sulawesi Selatan</title>
+  <meta name="description" content="Portal digital eksplorasi budaya Sulawesi Selatan: ensiklopedia, peta interaktif, galeri, aksara Lontara, dan asisten AI yang jawabannya bisa ditelusuri ke sumbernya.">
+  <link rel="icon" type="image/svg+xml" href="assets/svg/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/base.css?v=20261127a">
+  <link rel="stylesheet" href="css/components.css?v=20261127a">
+  <link rel="stylesheet" href="css/home.css?v=20261127a">
+  <link rel="stylesheet" href="css/feature.css?v=20261127a">
+</head>
+<body data-page="index">
+
+  <a class="skip-link" href="#main-content">Langsung ke konten utama</a>
+
+  <div id="main-nav"></div>
+
+  <main id="main-content">
+    <!-- ================= HERO WITH SLIDING BACKGROUND CAROUSEL ================= -->
+    <section class="hero" aria-label="Sorotan Budaya Sulawesi Selatan">
+      <div class="hero-carousel" id="hero-carousel">
+        <div class="hero-slide is-active" style="background-image: url('assets/img/pinisi.jpg');" data-title="Perahu Pinisi" data-place="Bulukumba — Warisan Dunia UNESCO"></div>
+        <div class="hero-slide" style="background-image: url('assets/img/tongkonan.jpg');" data-title="Rumah Adat Tongkonan" data-place="Tana Toraja &amp; Toraja Utara"></div>
+        <div class="hero-slide" style="background-image: url('assets/img/losari.jpg');" data-title="Pantai Losari" data-place="Kota Makassar"></div>
+        <div class="hero-slide" style="background-image: url('assets/img/benteng-rotterdam.jpg');" data-title="Benteng Rotterdam" data-place="Makassar — Cagar Budaya Nasional"></div>
+        <div class="hero-slide" style="background-image: url('assets/img/kete-kesu.jpg');" data-title="Perkampungan Ke'te' Kesu'" data-place="Toraja Utara"></div>
+        <div class="hero-slide" style="background-image: url('assets/img/tari-pakarena.jpg');" data-title="Tari Pakarena" data-place="Gowa &amp; Makassar"></div>
+      </div>
+      <div class="hero-slide-overlay" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <p class="hero__kicker">Sulawesi Selatan · 24 kabupaten &amp; kota</p>
+        <h1>Jelajahi Kekayaan Budaya Sulawesi Selatan</h1>
+        <p class="hero__tagline">
+          Ensiklopedia digital suku, bahasa, rumah adat, kuliner, kesenian,
+          hingga warisan budaya — lengkap dengan peta, galeri, dan asisten AI
+          yang jawabannya bisa ditelusuri ke sumbernya.
+        </p>
+
+        <form class="hero__search" id="hero-search-form" role="search">
+          <label class="visually-hidden" for="hero-search-input">Kata kunci pencarian</label>
+          <input class="input" type="search" id="hero-search-input" placeholder="Cari budaya… mis. tari, pinisi, coto">
+          <button class="btn btn--gold" type="submit">Cari</button>
+        </form>
+
+        <div class="hero__cta">
+          <a class="btn btn--outline" href="encyclopedia.html">Jelajahi Ensiklopedia</a>
+          <a class="btn btn--gold" href="assistant.html">✦ Tanya Asisten AI</a>
+        </div>
+      </div>
+
+      <!-- Kontrol & Indikator Carousel Hero -->
+      <div class="hero-carousel-controls" aria-label="Kontrol Carousel Foto">
+        <button class="hero-arrow-btn" id="hero-prev-btn" type="button" aria-label="Foto sebelumnya">❮</button>
+        <span class="hero-slide-badge" id="hero-slide-badge">📍 Perahu Pinisi · Bulukumba</span>
+        <div class="hero-dots" id="hero-dots"></div>
+        <button class="hero-arrow-btn" id="hero-next-btn" type="button" aria-label="Foto berikutnya">❯</button>
+      </div>
+    </section>
+
+    <div class="container">
+
+      <!-- ================= REKOMENDASI BUDAYA PILIHAN ================= -->
+      <section class="section rec-section" aria-labelledby="rec-title">
+        <div class="rec-head">
+          <div>
+            <span class="badge badge--gold" style="margin-bottom:0.35rem;">✦ Rekomendasi Terkurasi</span>
+            <h2 class="section-title" id="rec-title" style="margin:0;">Pilihan Penjelajahan Budaya</h2>
+          </div>
+          <div style="display:flex;gap:0.4rem;">
+            <button class="rec-nav-btn" id="rec-prev-btn" type="button" aria-label="Geser ke kiri">❮</button>
+            <button class="rec-nav-btn" id="rec-next-btn" type="button" aria-label="Geser ke kanan">❯</button>
+          </div>
+        </div>
+
+        <!-- Filter Tab Rekomendasi -->
+        <div class="rec-filter-tabs" role="tablist" aria-label="Filter Rekomendasi">
+          <button class="rec-tab is-active" type="button" data-filter="semua">🌟 Semua Pilihan</button>
+          <button class="rec-tab" type="button" data-filter="ikon">🏆 Ikon Utama</button>
+          <button class="rec-tab" type="button" data-filter="adat">🎭 Tradisi &amp; Ritual</button>
+          <button class="rec-tab" type="button" data-filter="arsitektur">🏛️ Rumah &amp; Sejarah</button>
+          <button class="rec-tab" type="button" data-filter="kuliner">🍲 Kuliner Khas</button>
+        </div>
+
+        <!-- Carousel / Slider Rekomendasi -->
+        <div class="rec-slider-container">
+          <div class="rec-slider-track" id="rec-slider-track" tabindex="0" role="region" aria-label="Daftar rekomendasi budaya"></div>
+        </div>
+      </section>
+
+      <!-- ================= KATEGORI CEPAT ================= -->
+      <section class="section" aria-labelledby="categories-title">
+        <div class="section-head">
+          <h2 class="section-title" id="categories-title">Telusuri per Kategori</h2>
+        </div>
+        <div class="category-grid" id="quick-categories"></div>
+      </section>
+
+      <!-- ================= ENTRI UNGGULAN ================= -->
+      <section class="section" aria-labelledby="featured-title">
+        <div class="section-head">
+          <h2 class="section-title" id="featured-title">Budaya Unggulan</h2>
+          <a href="encyclopedia.html">Lihat semua entri →</a>
+        </div>
+        <div class="card-grid" id="featured-grid"></div>
+        <div class="empty-state" id="featured-empty" hidden>
+          <h3>Belum ada entri unggulan</h3>
+          <p>Entri yang ditandai “unggulan” dan sudah terverifikasi akan tampil di sini.</p>
+        </div>
+      </section>
+
+      <!-- ================= STATISTIK + PROMO AI ================= -->
+      <section class="section" aria-labelledby="facts-title">
+        <div class="section-head">
+          <h2 class="section-title" id="facts-title">Portal dalam Angka</h2>
+        </div>
+        <div class="fact-strip" id="fact-strip"></div>
+
+        <div class="ai-promo">
+          <div>
+            <h2>✦ Punya pertanyaan tentang budaya Sulsel?</h2>
+            <p>Asisten AI kami menjawab berdasarkan entri terverifikasi di basis data — setiap jawaban menyertakan sumbernya.</p>
+          </div>
+          <a class="btn btn--gold" href="assistant.html">Mulai Bertanya</a>
+        </div>
+      </section>
+
+      <!-- ================= MINI PETA ================= -->
+      <section class="section" aria-labelledby="map-title">
+        <div class="section-head">
+          <h2 class="section-title" id="map-title">Sebaran Wilayah</h2>
+          <a href="map.html">Buka peta interaktif →</a>
+        </div>
+        <div class="mini-map">
+          <div id="mini-map-visual"></div>
+          <div>
+            <h3>Dari 21 kabupaten dan 3 kota</h3>
+            <p class="text-soft">
+              Setiap wilayah diwarnai sesuai jumlah entri budaya yang terkait.
+              Warna makin gelap berarti makin banyak entri. Klik wilayah pada
+              peta interaktif untuk melihat ringkasan budaya daerah tersebut
+              beserta tautan ke Google Maps.
+            </p>
+            <p><a class="btn btn--outline btn--sm" href="map.html">Buka peta lengkap</a></p>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <div id="main-footer"></div>
+
+  <script src="js/config.js?v=20261127a"></script>
+  <script src="js/db.js?v=20261127a"></script>
+  <script src="js/ui.js?v=20261127a"></script>
+  <script src="js/geo.js?v=20261127a"></script>
+  <script src="js/home.js?v=20261127a"></script>
+</body>
+</html>

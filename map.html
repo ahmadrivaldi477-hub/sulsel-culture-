@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peta Sebaran Budaya — Sulsel Culture AI Explorer</title>
+  <meta name="description" content="Peta interaktif sebaran budaya Sulawesi Selatan: 24 kabupaten/kota, jumlah entri budaya, situs warisan, dan tautan langsung ke Google Maps.">
+  <link rel="icon" type="image/svg+xml" href="assets/svg/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/base.css?v=20261127a">
+  <link rel="stylesheet" href="css/components.css?v=20261127a">
+  <link rel="stylesheet" href="css/page.css?v=20261127a">
+  <link rel="stylesheet" href="css/feature.css?v=20261127a">
+</head>
+<body data-page="map">
+
+  <a class="skip-link" href="#main-content">Langsung ke konten utama</a>
+
+  <div id="main-nav"></div>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Lokasi halaman">
+      <ol>
+        <li><a href="index.html">Beranda</a></li>
+        <li><span aria-current="page">Peta Sebaran</span></li>
+      </ol>
+    </nav>
+
+    <div class="map-head">
+      <h1>Peta Sebaran Budaya</h1>
+      <p class="text-soft">
+        Peta batas wilayah asli 24 kabupaten/kota Sulawesi Selatan. Warna makin
+        gelap menandakan makin banyak entri budaya di wilayah tersebut. Klik
+        wilayah atau titik situs untuk melihat ringkasan, lalu buka lokasinya
+        langsung di <strong>Google Maps</strong>.
+      </p>
+    </div>
+
+    <div class="map-toolbar">
+      <label class="visually-hidden" for="map-search">Cari wilayah</label>
+      <input class="input" type="search" id="map-search" placeholder="Cari kabupaten/kota… mis. Gowa, Toraja">
+      <label class="visually-hidden" for="map-category">Filter kategori</label>
+      <select class="select" id="map-category"></select>
+      <label class="visually-hidden" for="map-type">Jenis wilayah</label>
+      <select class="select" id="map-type">
+        <option value="all">Kabupaten &amp; kota</option>
+        <option value="kabupaten">Kabupaten saja</option>
+        <option value="kota">Kota saja</option>
+      </select>
+      <label class="chip" for="map-heritage-toggle">
+        <input type="checkbox" id="map-heritage-toggle" checked>
+        Titik situs warisan
+      </label>
+      <span class="result-count" id="map-count" role="status"></span>
+    </div>
+
+    <div class="map-layout">
+      <section class="map-card" aria-labelledby="map-card-title">
+        <div class="map-card__head">
+          <strong id="map-card-title">Atlas budaya Sulawesi Selatan</strong>
+          <span>Klik wilayah untuk detail</span>
+        </div>
+        <div class="map-svg-wrap" id="map-svg-wrap">
+          <svg class="map-svg" id="map-svg" viewBox="0 0 640 1040" role="img" aria-label="Peta batas 24 kabupaten dan kota di Sulawesi Selatan"></svg>
+          <div class="map-tooltip" id="map-tooltip" hidden></div>
+        </div>
+        <div class="map-legend" aria-label="Legenda peta">
+          <span><span class="legend-swatch geo-tone-0"></span>0 entri</span>
+          <span><span class="legend-swatch geo-tone-1"></span>1–2</span>
+          <span><span class="legend-swatch geo-tone-2"></span>3–5</span>
+          <span><span class="legend-swatch geo-tone-3"></span>6–9</span>
+          <span><span class="legend-swatch geo-tone-4"></span>10+</span>
+          <span><span class="geo-heritage-pin" aria-hidden="true">◆</span> Situs warisan</span>
+        </div>
+        <p class="map-note">
+          Batas wilayah: geoBoundaries (OpenStreetMap, ODbL), disederhanakan.
+          Posisi situs bersifat perkiraan dan perlu diverifikasi.
+        </p>
+      </section>
+
+      <aside class="map-panel" id="map-panel" aria-live="polite"></aside>
+    </div>
+
+    <section class="section" aria-labelledby="index-title">
+      <div class="section-head">
+        <h2 class="section-title" id="index-title">Indeks 24 Wilayah</h2>
+        <span class="text-soft" id="index-note"></span>
+      </div>
+      <div class="map-panel__card">
+        <ul class="map-index" id="region-index"></ul>
+      </div>
+    </section>
+  </main>
+
+  <div id="main-footer"></div>
+
+  <script src="js/config.js?v=20261127a"></script>
+  <script src="js/db.js?v=20261127a"></script>
+  <script src="js/ui.js?v=20261127a"></script>
+  <script src="js/geo.js?v=20261127a"></script>
+  <script src="js/map.js?v=20261127a"></script>
+</body>
+</html>

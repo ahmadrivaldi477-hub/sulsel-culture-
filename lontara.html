@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aksara Lontara — Sulsel Culture AI Explorer</title>
+  <meta name="description" content="Belajar aksara Lontara Sulawesi Selatan: huruf dasar, tanda vokal, contoh tulisan, bahasa yang memakainya, dan alat transliterasi Latin ke Lontara.">
+  <link rel="icon" type="image/svg+xml" href="assets/svg/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/base.css?v=20261127a">
+  <link rel="stylesheet" href="css/components.css?v=20261127a">
+  <link rel="stylesheet" href="css/page.css?v=20261127a">
+  <link rel="stylesheet" href="css/feature.css?v=20261127a">
+</head>
+<body data-page="lontara">
+
+  <a class="skip-link" href="#main-content">Langsung ke konten utama</a>
+
+  <div id="main-nav"></div>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Lokasi halaman">
+      <ol>
+        <li><a href="index.html">Beranda</a></li>
+        <li><span aria-current="page">Aksara Lontara</span></li>
+      </ol>
+    </nav>
+
+    <header class="lontara-hero">
+      <p class="hero__kicker">Warisan takbenda · Sulawesi Selatan</p>
+      <h1>Aksara Lontara</h1>
+      <p>
+        Aksara tradisional Bugis–Makassar yang dipakai menulis naskah, sejarah,
+        silsilah, dan sastra di Sulawesi Selatan. Di halaman ini Anda bisa
+        melihat huruf dasar, tanda vokal, contoh kata, dan menulis nama sendiri
+        ke dalam aksara Lontara.
+      </p>
+      <span class="lontara-hero__char" aria-hidden="true">ᨒᨚᨈᨑ</span>
+    </header>
+
+    <div class="lontara-layout">
+      <!-- Translator -->
+      <section class="lontara-box" aria-labelledby="translator-title">
+        <h2 id="translator-title">Tulis dengan Aksara Lontara</h2>
+        <p class="text-soft">
+          Ketik kata atau nama dalam huruf Latin, lalu lihat perkiraan
+          transliterasinya. Alat ini bekerja per suku kata dan mengabaikan
+          konsonan akhir — sama seperti cara aksara Lontara tradisional.
+        </p>
+        <div class="field">
+          <label class="label" for="latin-input">Kata / nama (huruf Latin)</label>
+          <input class="input" id="latin-input" type="text" value="Sulawesi Selatan" placeholder="mis. Lontara, Makassar, Gowa" autocomplete="off">
+        </div>
+        <div class="lontara-output" id="lontara-output" aria-live="polite"></div>
+        <div class="lontara-tools">
+          <button class="btn btn--primary btn--sm" type="button" id="transliterate-btn">Ubah ke Lontara</button>
+          <button class="btn btn--gold btn--sm" type="button" id="speak-output-btn">🔊 Dengar Suara</button>
+          <button class="btn btn--outline btn--sm" type="button" id="example-btn">Contoh: Makassar</button>
+          <button class="btn btn--ghost btn--sm" type="button" id="clear-btn">Bersihkan</button>
+        </div>
+        <div class="lontara-letter-detail" id="syllable-detail" hidden></div>
+        <p class="help-text" style="margin-top:0.7rem">
+          Hasil bersifat perkiraan. Konsonan akhir (mis. <em>-n</em>, <em>-ng</em>,
+          <em>-s</em>) tidak ditulis dalam aksara Lontara, sehingga pembaca
+          menebaknya dari konteks.
+        </p>
+      </section>
+
+      <!-- Intro -->
+      <section class="lontara-box" aria-labelledby="about-title">
+        <h2 id="about-title">Apa itu Lontara?</h2>
+        <p id="lontara-intro">Memuat penjelasan…</p>
+        <div class="notice notice--warning" id="lontara-verify" hidden></div>
+        <div class="language-cards" aria-label="Bahasa pengguna aksara Lontara">
+          <article class="language-card">
+            <h3>Bahasa Bugis</h3>
+            <p class="lang-local">Basa Ugi</p>
+            <p class="text-soft" style="font-size:0.84rem;margin:0.3rem 0 0">Penutur tersebar di Bone, Wajo, Soppeng, Sidenreng Rappang, Luwu, dan kawasan Bugis lainnya.</p>
+          </article>
+          <article class="language-card">
+            <h3>Bahasa Makassar</h3>
+            <p class="lang-local">Basa Mangkasara'</p>
+            <p class="text-soft" style="font-size:0.84rem;margin:0.3rem 0 0">Dipakai di Makassar, Gowa, Takalar, Jeneponto, Bantaeng, dan Bulukumba.</p>
+          </article>
+          <article class="language-card">
+            <h3>Bahasa Mandar</h3>
+            <p class="lang-local">Basa Mandar</p>
+            <p class="text-soft" style="font-size:0.84rem;margin:0.3rem 0 0">Berkaitan erat dengan tradisi tulis Lontara; wilayah Mandar kini berada di Sulawesi Barat.</p>
+          </article>
+          <article class="language-card">
+            <h3>Bahasa Toraja</h3>
+            <p class="lang-local">Basa Toraja</p>
+            <p class="text-soft" style="font-size:0.84rem;margin:0.3rem 0 0">Tidak memakai Lontara. Tradisi Toraja lebih kuat pada sastra lisan dan aksara/tanda budaya yang berbeda.</p>
+          </article>
+        </div>
+      </section>
+    </div>
+
+    <!-- Huruf dasar -->
+    <section class="section" aria-labelledby="letters-title">
+      <div class="section-head">
+        <h2 class="section-title" id="letters-title">Huruf Dasar (Ina' Surat)</h2>
+        <span class="text-soft">Klik huruf untuk melihat keterangannya</span>
+      </div>
+      <div class="lontara-box">
+        <p class="text-soft">
+          Setiap huruf memiliki vokal bawaan <strong>/a/</strong>. Vokal lain
+          ditambahkan lewat tanda diakritik di atas, bawah, depan, atau belakang
+          huruf. Totalnya ada 23 huruf dasar dalam blok Unicode Buginese.
+        </p>
+        <div class="lontara-grid" id="letter-grid"></div>
+        <div class="lontara-letter-detail" id="letter-detail" hidden></div>
+      </div>
+    </section>
+
+    <!-- Tanda vokal -->
+    <section class="section" aria-labelledby="signs-title">
+      <div class="section-head">
+        <h2 class="section-title" id="signs-title">Tanda Vokal &amp; Tanda Baca</h2>
+      </div>
+      <div class="lontara-box">
+        <h3 style="font-size:1rem">Tanda vokal (ana' surat)</h3>
+        <div class="lontara-sign-grid" id="vowel-grid"></div>
+        <h3 style="font-size:1rem;margin-top:1.25rem">Tanda baca</h3>
+        <div class="lontara-sign-grid" id="punctuation-grid"></div>
+      </div>
+    </section>
+
+    <!-- Contoh -->
+    <section class="section" aria-labelledby="examples-title">
+      <div class="section-head">
+        <h2 class="section-title" id="examples-title">Contoh Tulisan</h2>
+      </div>
+      <div id="example-list"></div>
+    </section>
+
+    <!-- Frasa -->
+    <section class="section" aria-labelledby="phrases-title">
+      <div class="section-head">
+        <h2 class="section-title" id="phrases-title">Frasa Sehari-hari</h2>
+      </div>
+      <div class="lontara-box">
+        <p class="text-soft">
+          Contoh frasa dalam bahasa Bugis, Makassar, dan Mandar. Ejaan dan
+          pelafalan dapat berbeda antardaerah; anggap tabel ini sebagai
+          pengenalan awal, bukan kamus resmi.
+        </p>
+        <div class="table-wrap">
+          <table class="phrase-table">
+            <thead>
+              <tr><th>Bahasa</th><th>Frasa Latin</th><th>Arti</th><th>Aksara Lontara</th></tr>
+            </thead>
+            <tbody id="phrase-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Batasan & sumber -->
+    <section class="section" aria-labelledby="limits-title">
+      <div class="section-head">
+        <h2 class="section-title" id="limits-title">Batasan &amp; Sumber</h2>
+      </div>
+      <div class="lontara-box">
+        <ul id="limits-list"></ul>
+        <h3 style="font-size:1rem;margin-top:1rem">Sumber</h3>
+        <ul class="source-list" id="source-list"></ul>
+      </div>
+    </section>
+  </main>
+
+  <div id="main-footer"></div>
+
+  <script src="js/config.js?v=20261127a"></script>
+  <script src="js/db.js?v=20261127a"></script>
+  <script src="js/ui.js?v=20261127a"></script>
+  <script src="js/lontara.js?v=20261127a"></script>
+</body>
+</html>

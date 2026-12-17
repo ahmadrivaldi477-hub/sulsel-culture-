@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ilustrasi skematis benteng, bukan foto lokasi">
+  <rect width="800" height="600" fill="#f4e9d2"/>
+  <circle cx="650" cy="120" r="58" fill="#e7ce8f"/>
+  <path d="M0 430q200-50 400 0t400-30v200H0z" fill="#d8c49b"/>
+  <g fill="#5e161c">
+    <rect x="170" y="320" width="460" height="140"/>
+    <rect x="170" y="285" width="80" height="175"/>
+    <rect x="360" y="255" width="80" height="205"/>
+    <rect x="550" y="285" width="80" height="175"/>
+    <path d="M160 285l50-40 50 40zM350 255l50-45 50 45zM540 285l50-40 50 40z"/>
+  </g>
+  <g fill="#f9f4ea">
+    <rect x="170" y="280" width="18" height="18"/><rect x="206" y="280" width="18" height="18"/><rect x="242" y="280" width="18" height="18"/>
+    <rect x="360" y="250" width="18" height="18"/><rect x="396" y="250" width="18" height="18"/><rect x="432" y="250" width="18" height="18"/>
+    <rect x="550" y="280" width="18" height="18"/><rect x="586" y="280" width="18" height="18"/><rect x="622" y="280" width="18" height="18"/>
+  </g>
+  <path d="M370 460v-70a30 30 0 0 1 60 0v70z" fill="#c99a2e"/>
+  <g fill="#c99a2e"><rect x="240" y="370" width="26" height="36"/><rect x="534" y="370" width="26" height="36"/></g>
+  <text x="24" y="574" font-family="sans-serif" font-size="22" font-weight="700" fill="#5e161c" opacity="0.72">ILUSTRASI · BUKAN FOTO</text>
+</svg>

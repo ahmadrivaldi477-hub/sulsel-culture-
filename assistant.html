@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asisten AI Budaya — Sulsel Culture AI Explorer</title>
+  <meta name="description" content="Tanya jawab seputar budaya Sulawesi Selatan. Asisten menjawab dari basis data entri terverifikasi dan menyertakan sumbernya.">
+  <link rel="icon" type="image/svg+xml" href="assets/svg/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/base.css?v=20261127a">
+  <link rel="stylesheet" href="css/components.css?v=20261127a">
+  <link rel="stylesheet" href="css/page.css?v=20261127a">
+  <link rel="stylesheet" href="css/feature.css?v=20261127a">
+</head>
+<body data-page="assistant">
+
+  <a class="skip-link" href="#main-content">Langsung ke konten utama</a>
+
+  <div id="main-nav"></div>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Lokasi halaman">
+      <ol>
+        <li><a href="index.html">Beranda</a></li>
+        <li><span aria-current="page">Asisten AI</span></li>
+      </ol>
+    </nav>
+
+    <div class="page-head">
+      <h1>Asisten AI Budaya</h1>
+      <p class="text-soft">
+        Tanya jawab tentang budaya Sulawesi Selatan. Asisten mencari dulu ke
+        basis data situs, lalu menyusun jawaban beserta <strong>sumber dan
+        tautan</strong> yang bisa Anda periksa sendiri. Tanpa API key pun
+        asisten sudah bisa menjawab dari data lokal.
+      </p>
+    </div>
+
+    <div class="assistant-layout">
+      <section class="chat-shell" aria-labelledby="chat-title">
+        <div class="chat-head">
+          <div>
+            <h1 id="chat-title">✦ Tanya Budaya Sulsel</h1>
+            <p>Jawaban berbasis entri situs, bukan karangan bebas.</p>
+          </div>
+          <span class="badge badge--verified" id="chat-mode-badge">Mode basis data</span>
+        </div>
+
+        <div class="chat-suggestions" id="chat-suggestions" aria-label="Contoh pertanyaan"></div>
+
+        <div class="chat-log" id="chat-log" role="log" aria-live="polite" aria-label="Percakapan dengan asisten"></div>
+
+        <form class="chat-form" id="chat-form">
+          <label class="visually-hidden" for="chat-input">Tulis pertanyaan</label>
+          <input class="input" id="chat-input" type="text" placeholder="mis. Apa itu Tari Pakarena?" autocomplete="off">
+          <button class="btn btn--primary" type="submit" id="chat-send">Kirim</button>
+        </form>
+        <p class="chat-hint">
+          Tekan Enter untuk mengirim. Asisten menjawab berdasarkan basis data terverifikasi — selalu cek tautan rujukan yang disertakan.
+        </p>
+      </section>
+
+      <aside class="chat-side">
+        <section class="aside-box">
+          <h2>Cara kerja</h2>
+          <ol>
+            <li>Pertanyaan dipecah menjadi kata kunci.</li>
+            <li>Sistem mencari entri paling relevan di ensiklopedia dan warisan.</li>
+            <li>Jawaban disusun dari ringkasan entri, lalu sumbernya ditampilkan.</li>
+            <li>Bila tidak ada yang cocok, pertanyaan dicatat agar admin menambah konten.</li>
+          </ol>
+        </section>
+
+        <section class="aside-box">
+          <h2>Contoh yang bisa ditanyakan</h2>
+          <ul>
+            <li>“Apa itu Tari Pakarena?”</li>
+            <li>“Di mana Benteng Rotterdam?”</li>
+            <li>“Makanan khas Makassar apa saja?”</li>
+            <li>“Jelaskan aksara Lontara.”</li>
+            <li>“Warisan budaya di Bulukumba.”</li>
+          </ul>
+        </section>
+
+        <details class="ai-settings" id="ai-settings">
+          <summary>Pengaturan AI (opsional)</summary>
+          <p class="help-text">
+            Tanpa API key, asisten memakai jawaban lokal dari basis data.
+            Dengan API key Gemini, jawaban bisa lebih luwes — tetapi tetap
+            dibatasi pada konteks entri yang ditemukan.
+          </p>
+          <div class="field">
+            <label class="label" for="ai-key">API key Gemini</label>
+            <input class="input" id="ai-key" type="password" placeholder="AIza…" autocomplete="off">
+          </div>
+          <div class="lontara-tools">
+            <button class="btn btn--primary btn--sm" type="button" id="ai-save">Simpan</button>
+            <button class="btn btn--ghost btn--sm" type="button" id="ai-clear">Hapus</button>
+          </div>
+          <p class="help-text" id="ai-status" style="margin-top:0.5rem">Memeriksa pengaturan…</p>
+          <p class="help-text" style="margin-top:0.5rem">
+            Key disimpan hanya di localStorage browser ini. Untuk tugas/demo,
+            jangan pakai key pribadi di komputer bersama.
+          </p>
+        </details>
+
+        <section class="aside-box">
+          <h2>Log pertanyaan</h2>
+          <p class="help-text" id="unanswered-count">Memuat…</p>
+          <p class="help-text">Pertanyaan yang tidak terjawab membantu admin mengetahui konten yang perlu ditambah.</p>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <div id="main-footer"></div>
+
+  <script src="js/config.js?v=20261127a"></script>
+  <script src="js/db.js?v=20261127a"></script>
+  <script src="js/ui.js?v=20261127a"></script>
+  <script src="js/assistant.js?v=20261127a"></script>
+</body>
+</html>

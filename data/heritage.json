@@ -1,0 +1,809 @@
+[
+  {
+    "id": "her-001",
+    "slug": "perahu-pinisi",
+    "title": "Perahu Pinisi",
+    "localName": "Pinisi",
+    "kind": "warisan-takbenda",
+    "categoryId": "sejarah",
+    "period": "Abad ke-14 hingga kini",
+    "preservationStatus": "Warisan Budaya Takbenda Dunia UNESCO (2017)",
+    "regionIds": [
+      "bulukumba",
+      "bone"
+    ],
+    "summary": "Seni pembuatan perahu layar tradisional Bugis-Makassar di Bulukumba, diakui UNESCO sebagai Warisan Budaya Takbenda Dunia.",
+    "content": "Pinisi adalah mahakarya perahu layar tradisional suku Bugis-Makassar yang berpusat di Tanah Beru, Bira, dan Batu Licin di Kabupaten Bulukumba. Keunikan utama perahu Pinisi terletak pada proses pembangunannya yang dilakukan sepenuhnya secara manual tanpa gambar teknik, mengandalkan intuisi dan kearifan para Panrita Lopi (ahli pembuat perahu). Seluruh konstruksi kayu dirakit dengan pasak kayu tanpa paku besi. Pada 7 Desember 2017, seni pembuatan perahu Pinisi resmi ditetapkan oleh UNESCO sebagai Warisan Budaya Takbenda Dunia (Intangible Cultural Heritage of Humanity).",
+    "mediaIds": [
+      "med-001"
+    ],
+    "sourceIds": [
+      "src-002",
+      "src-006"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-10T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-17T09:00:00Z",
+    "lat": -5.5667,
+    "lng": 120.4333,
+    "mapNote": "Kawasan galangan perahu Pinisi, Tanah Beru, Kabupaten Bulukumba."
+  },
+  {
+    "id": "her-002",
+    "slug": "aksara-lontara",
+    "title": "Aksara Lontara",
+    "localName": "Lontara'",
+    "kind": "warisan-takbenda",
+    "categoryId": "bahasa",
+    "period": "Abad ke-12 hingga kini",
+    "preservationStatus": "Warisan Budaya Takbenda Indonesia & Memory of the World UNESCO (I La Galigo)",
+    "regionIds": [
+      "wajo",
+      "soppeng",
+      "makassar",
+      "bone"
+    ],
+    "summary": "Sistem aksara tradisional bersuku kata (abugida) untuk bahasa Bugis, Makassar, dan Mandar.",
+    "content": "Aksara Lontara adalah aksara tradisional berjenis abugida yang digunakan untuk menulis bahasa Bugis, Makassar, Mandar, dan Toraja. Nama lontara berasal dari kata pohon lontar (Borassus flabellifer), karena naskah-naskah kuno pada masa lampau digoreskan pada daun lontar kering yang dirangkai seperti pita gulungan kaset. Bentuk aksara ini menganut filosofi 'Sulapa Eppa' (segi empat), melambangkan empat elemen alam: api, air, angin, dan tanah. Melalui aksara ini, epos terpanjang dunia I La Galigo tersimpan dan telah diakui oleh UNESCO sebagai Ingatan Kolektif Dunia (Memory of the World).",
+    "mediaIds": [
+      "med-036",
+      "med-007",
+      "med-034"
+    ],
+    "sourceIds": [
+      "src-001",
+      "src-006"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-10T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-17T09:00:00Z",
+    "lat": -5.2019,
+    "lng": 119.4498,
+    "mapNote": "Koleksi Naskah Kuno Lontara di Museum Balla Lompoa & Balai Pelestarian Budaya Sulsel."
+  },
+  {
+    "id": "her-003",
+    "slug": "benteng-rotterdam",
+    "title": "Benteng Rotterdam",
+    "localName": "Benteng Jumpandang",
+    "kind": "situs-sejarah",
+    "categoryId": "sejarah",
+    "period": "1545 M (Kerajaan Gowa) / 1667 M (VOC)",
+    "preservationStatus": "Cagar Budaya Nasional Peringkat Nasional",
+    "regionIds": [
+      "makassar"
+    ],
+    "summary": "Benteng bersejarah peninggalan Kerajaan Gowa ke-9 yang kemudian direbut VOC Belanda.",
+    "content": "Fort Rotterdam atau Benteng Ujung Pandang didirikan pada tahun 1545 oleh Raja Gowa ke-9, I Manrigau Daeng Bonto Karaeng Lakiung Tumapa'risi' Kallonna. Awalnya benteng ini berbahan tanah liat, lalu pada masa Sultan Alauddin (1634) diperkuat dengan batuan padas hitam dari Pegunungan Karst Maros. Setelah Perjanjian Bongaya (1667), benteng diserahkan ke VOC di bawah Cornelis Speelman dan dinamai Fort Rotterdam. Di dalam benteng terdapat Museum La Galigo dengan lebih dari 4.000 benda bersejarah serta ruang tahanan Pangeran Diponegoro saat diasingkan pada 1834–1855.",
+    "mediaIds": [
+      "med-011"
+    ],
+    "sourceIds": [
+      "src-002",
+      "src-006"
+    ],
+    "featured": true,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-10T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-17T09:00:00Z",
+    "lat": -5.1331,
+    "lng": 119.4066,
+    "mapNote": "Kompleks Benteng Rotterdam, Jl. Ujung Pandang No. 1, Kota Makassar."
+  },
+  {
+    "id": "her-004",
+    "slug": "taman-prasejarah-leang-leang",
+    "title": "Taman Prasejarah Leang-Leang",
+    "localName": "Leang-Leang",
+    "kind": "situs-prasejarah",
+    "categoryId": "sejarah",
+    "period": "Kurang lebih 45.000–50.000 tahun yang lalu (Pleistosen Akhir)",
+    "preservationStatus": "Cagar Budaya Nasional & Bagian Maros Pangkep UNESCO Global Geopark",
+    "regionIds": [
+      "maros"
+    ],
+    "summary": "Kawasan gua prasejarah dengan lukisan cadas tertua di dunia yang menggambarkan kehidupan manusia purba.",
+    "content": "Taman Prasejarah Leang-Leang terletak di kawasan Karst Maros-Pangkep yang merupakan salah satu bentang alam karst terluas dan terindah di dunia. Di gua-gua karst ini (antara lain Leang Pettae dan Leang Pettakere), para arkeolog menemukan cap tangan purba (hand stencils) serta lukisan babi rusa tertua di bumi yang diperkirakan berusia lebih dari 45.000 tahun. Situs ini membuktikan keberadaan peradaban seni visual tertua manusia modern di Asia Tenggara dan telah ditetapkan sebagai bagian dari Maros Pangkep UNESCO Global Geopark.",
+    "mediaIds": [
+      "med-012"
+    ],
+    "sourceIds": [
+      "src-006",
+      "src-002"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-10T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-17T09:00:00Z",
+    "lat": -4.9789,
+    "lng": 119.6667,
+    "mapNote": "Taman Prasejarah Leang-Leang, Kelurahan Leang-Leang, Kecamatan Bantimurung, Maros."
+  },
+  {
+    "id": "her-005",
+    "slug": "perkampungan-adat-kete-kesu",
+    "title": "Perkampungan Adat Kete Kesu",
+    "localName": "Ke'te' Kesu'",
+    "kind": "perkampungan-adat",
+    "categoryId": "sejarah",
+    "period": "Abad ke-17 hingga kini (lebih dari 400 tahun)",
+    "preservationStatus": "Cagar Budaya Nasional & Tentative List Warisan Dunia UNESCO",
+    "regionIds": [
+      "torautara"
+    ],
+    "summary": "Perkampungan adat megalitik Toraja dengan deretan Tongkonan megah, alang sura, dan makam tebing kuno.",
+    "content": "Ke'te' Kesu' adalah perkampungan adat tradisional di Desa Bonoran, Sanggalangi, Toraja Utara yang telah berusia lebih dari 400 tahun. Kawasan ini merupakan cagar budaya terlengkap yang melestarikan tata ruang adat Toraja: deretan Tongkonan menghadap ke utara berhadapan langsung dengan lumbung padi (alang sura), rante (lapangan upacara megalitik), serta kuburan tebing batu kapur purba dan peti mati gantung (erong). Di sini pengunjung dapat menyaksikan langsung ukiran Toraja bernilai seni tinggi serta tradisi pemakaman leluhur suku Toraja.",
+    "mediaIds": [
+      "med-013",
+      "med-002"
+    ],
+    "sourceIds": [
+      "src-002",
+      "src-006"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-10T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-17T09:00:00Z",
+    "lat": -2.9864,
+    "lng": 119.8867,
+    "mapNote": "Kawasan Cagar Budaya Ke'te' Kesu', Bonoran, Sanggalangi, Toraja Utara."
+  },
+  {
+    "id": "her-006",
+    "slug": "benteng-batu-terang",
+    "title": "Benteng Batu Terang",
+    "localName": "Benteng Batu Terang",
+    "kind": "situs-sejarah",
+    "categoryId": "sejarah",
+    "period": "Masa kerajaan lokal Bantaeng",
+    "preservationStatus": "Tercatat sebagai cagar budaya Sulawesi Selatan",
+    "regionIds": [
+      "bantaeng"
+    ],
+    "summary": "Sisa benteng batu peninggalan masa kerajaan di Bantaeng yang tercatat sebagai cagar budaya.",
+    "content": "Benteng Batu Terang merupakan salah satu tinggalan arkeologi di Kabupaten Bantaeng, Sulawesi Selatan, yang tercatat dalam daftar cagar budaya provinsi. Benteng ini dibangun dari susunan batu dan dahulu berfungsi sebagai sarana pertahanan masyarakat setempat. Letaknya di kawasan perbukitan Bantaeng yang secara historis menjadi wilayah kekuasaan kerajaan lokal sebelum masuknya pengaruh Gowa dan Bugis. Kini sisa-sisa struktur benteng menjadi bukti jejak permukiman lama dan menjadi salah satu objek yang dipantau pelestariannya oleh dinas kebudayaan daerah.",
+    "mediaIds": [
+      "med-054"
+    ],
+    "sourceIds": [
+      "src-002",
+      "src-006"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:00:00Z",
+    "lat": -5.5383,
+    "lng": 119.9667,
+    "mapNote": "Kawasan Benteng Batu Terang, Kabupaten Bantaeng."
+  },
+  {
+    "id": "her-007",
+    "slug": "rumah-adat-lapinceng",
+    "title": "Rumah Adat Lapinceng",
+    "localName": "Bola Lapinceng",
+    "kind": "perkampungan-adat",
+    "categoryId": "rumah-adat",
+    "period": "Abad ke-19 hingga awal abad ke-20 (perkiraan)",
+    "preservationStatus": "Tercatat sebagai cagar budaya Sulawesi Selatan",
+    "regionIds": [
+      "barru"
+    ],
+    "summary": "Rumah adat Bugis di Barru dengan struktur panggung kayu dan tata ruang tiga lapis yang khas.",
+    "content": "Rumah Adat Lapinceng berada di Kabupaten Barru dan tercatat sebagai cagar budaya Sulawesi Selatan. Bangunannya mengikuti gaya rumah panggung Bugis dengan tiang kayu, atap berbentuk pelana, serta pembagian ruang vertikal yang lazim disebut lontang. Bagian depan berupa teras terbuka (lego-lego) tempat tamu diterima, bagian tengah menjadi ruang keluarga, dan bagian belakang dipakai untuk dapur serta ruang privat. Keberadaan rumah adat ini menunjukkan bahwa arsitektur Bugis tidak hanya berkembang di Bone atau Wajo, tetapi juga di wilayah pesisir Barru yang menjadi jalur perdagangan.",
+    "mediaIds": [
+      "med-055"
+    ],
+    "sourceIds": [
+      "src-002",
+      "src-006"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:00:00Z",
+    "lat": -4.4123,
+    "lng": 119.6172,
+    "mapNote": "Desa Lapinceng, Kabupaten Barru."
+  },
+  {
+    "id": "her-008",
+    "slug": "istana-raja-bone",
+    "title": "Istana Raja Bone",
+    "localName": "Saoraja Bone",
+    "kind": "situs-sejarah",
+    "categoryId": "sejarah",
+    "period": "Masa Kerajaan Bone",
+    "preservationStatus": "Tercatat sebagai cagar budaya Sulawesi Selatan",
+    "regionIds": [
+      "bone"
+    ],
+    "summary": "Kompleks istana raja-raja Bone di Watampone yang menjadi pusat pemerintahan kerajaan Bugis terbesar.",
+    "content": "Istana Raja Bone terletak di Watampone, pusat pemerintahan Kerajaan Bone yang pernah menjadi salah satu kekuatan utama di jazirah Sulawesi Selatan. Kompleks ini menjadi tempat tinggal raja sekaligus pusat pengambilan keputusan adat dan politik, termasuk pada masa Arung Palakka. Bangunannya mengadaptasi arsitektur rumah panggung Bugis dengan tambahan ruang audiensi dan bangunan pendukung. Setelah kerajaan berakhir, kawasan istana tetap dipelihara dan sebagian koleksinya dapat dilihat di museum daerah. Kini kompleks tersebut tercatat sebagai cagar budaya dan menjadi rujukan sejarah masyarakat Bone.",
+    "mediaIds": [
+      "med-056"
+    ],
+    "sourceIds": [
+      "src-002",
+      "src-006"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:00:00Z",
+    "lat": -4.5386,
+    "lng": 120.3297,
+    "mapNote": "Kawasan bekas istana raja Bone, Watampone."
+  },
+  {
+    "id": "her-009",
+    "slug": "situs-megalitik-dolmen",
+    "title": "Situs Megalitik Dolmen",
+    "localName": "Dolmen",
+    "kind": "situs-prasejarah",
+    "categoryId": "sejarah",
+    "period": "Masa megalitik (prasejarah hingga masa klasik awal)",
+    "preservationStatus": "Tercatat sebagai cagar budaya Sulawesi Selatan",
+    "regionIds": [
+      "bulukumba"
+    ],
+    "summary": "Dolmen batu peninggalan tradisi megalitik di Bulukumba, saksi tradisi penguburan dan ritual masa lampau.",
+    "content": "Situs Megalitik Dolmen di Kabupaten Bulukumba merupakan bagian dari tradisi megalitik yang tumbuh di kawasan Sulawesi Selatan. Dolmen adalah bangunan batu berbentuk meja yang tersusun dari beberapa batu penopang dan batu penutup, dahulu digunakan dalam ritual penguburan atau penghormatan leluhur. Situs ini menunjukkan bahwa masyarakat Bulukumba telah memiliki kepercayaan dan teknologi batu jauh sebelum pengaruh Islam dan kerajaan-kerajaan Bugis-Makassar berkembang. Hingga kini situs tersebut tercatat sebagai cagar budaya dan menjadi bahan kajian arkeologi tentang penyebaran tradisi megalitik di pesisir timur Sulawesi Selatan.",
+    "mediaIds": [
+      "med-057"
+    ],
+    "sourceIds": [
+      "src-002",
+      "src-006"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:00:00Z",
+    "lat": -5.55,
+    "lng": 120.2,
+    "mapNote": "Kawasan situs megalitik, Kabupaten Bulukumba."
+  },
+  {
+    "id": "her-010",
+    "slug": "benteng-alla",
+    "title": "Benteng Alla",
+    "localName": "Benteng Alla",
+    "kind": "situs-sejarah",
+    "categoryId": "sejarah",
+    "period": "1905 (masa perlawanan terhadap Belanda)",
+    "preservationStatus": "Tercatat sebagai cagar budaya Sulawesi Selatan",
+    "regionIds": [
+      "enrekang"
+    ],
+    "summary": "Situs pertahanan rakyat Enrekang di dataran tinggi Baroko, saksi perlawanan terhadap Belanda pada 1905.",
+    "content": "Benteng Alla terletak di Desa Benteng Alla Utara, Kecamatan Baroko, Kabupaten Enrekang, di kawasan dataran tinggi yang menghubungkan Enrekang dengan Tana Toraja. Situs ini menjadi saksi perlawanan terakhir rakyat Enrekang terhadap Belanda pada tahun 1905. Kawasan benteng memiliki pintu utama dan luas sekitar 80 hektare, memanfaatkan kontur bukit serta susunan batu dan tanah sebagai pertahanan. Posisi Enrekang yang berada di jalur perdagangan kopi dan hasil hutan dari pegunungan ke pesisir membuat kawasan ini strategis. Kini Benteng Alla dikembangkan sebagai objek wisata sejarah dan tercatat sebagai cagar budaya.",
+    "mediaIds": [
+      "med-058"
+    ],
+    "sourceIds": [
+      "src-002",
+      "src-006"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:00:00Z",
+    "lat": -3.3,
+    "lng": 119.75,
+    "mapNote": "Desa Benteng Alla Utara, Kecamatan Baroko, Enrekang."
+  },
+  {
+    "id": "her-011",
+    "slug": "benteng-somba-opu",
+    "title": "Benteng Somba Opu",
+    "localName": "Benteng Somba Opu",
+    "kind": "situs-sejarah",
+    "categoryId": "sejarah",
+    "period": "1525–1669",
+    "preservationStatus": "Situs cagar budaya; dikembangkan sebagai kawasan wisata budaya",
+    "regionIds": [
+      "gowa"
+    ],
+    "summary": "Benteng utama Kesultanan Gowa yang dibangun pada 1525 dan pernah menjadi pusat perdagangan rempah.",
+    "content": "Benteng Somba Opu dibangun sekitar tahun 1525 oleh Raja Gowa ke-9, Daeng Matanre Karaeng Tumapa'risi' Kallonna, di pesisir Kabupaten Gowa. Pada masa kejayaan Kesultanan Gowa, benteng ini bukan hanya pertahanan tetapi juga pusat perdagangan dan pelabuhan tempat pedagang dari Asia hingga Eropa bertemu. Setelah Perang Makassar, benteng dihancurkan oleh VOC pada 1669. Kini kawasan tersebut direkonstruksi menjadi taman budaya yang memuat rumah adat berbagai daerah di Sulawesi Selatan dan menjadi salah satu ikon wisata sejarah di Gowa.",
+    "mediaIds": [
+      "med-037"
+    ],
+    "sourceIds": [
+      "src-001",
+      "src-002"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:00:00Z",
+    "lat": -5.1983,
+    "lng": 119.4025,
+    "mapNote": "Jalan Daeng Tata, Kelurahan Benteng Somba Opu, Kecamatan Barombong, Gowa."
+  },
+  {
+    "id": "her-012",
+    "slug": "rumah-adat-tolo",
+    "title": "Rumah Adat Tolo",
+    "localName": "Bola Tolo",
+    "kind": "perkampungan-adat",
+    "categoryId": "rumah-adat",
+    "period": "Masa kerajaan lokal Jeneponto",
+    "preservationStatus": "Tercatat sebagai cagar budaya Sulawesi Selatan",
+    "regionIds": [
+      "jeneponto"
+    ],
+    "summary": "Rumah adat panggung di Tolo, Jeneponto, yang mempertahankan tata ruang rumah Bugis-Makassar.",
+    "content": "Rumah Adat Tolo terletak di wilayah Tolo, Kabupaten Jeneponto, dan tercatat sebagai cagar budaya. Seperti rumah tradisional di pesisir selatan Sulawesi Selatan, bangunannya berupa rumah panggung kayu dengan atap pelana dan teras depan yang luas. Pembagian ruangnya mengikuti pola tiga bagian: teras untuk menerima tamu, ruang tengah untuk kegiatan keluarga, dan ruang belakang yang lebih privat. Keberadaan rumah adat ini memperlihatkan perpaduan budaya Makassar dan Bugis di Jeneponto, daerah yang berada di persimpangan jalur pelayaran dan perdagangan pesisir.",
+    "mediaIds": [
+      "med-059"
+    ],
+    "sourceIds": [
+      "src-002",
+      "src-006"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:00:00Z",
+    "lat": -5.55,
+    "lng": 119.75,
+    "mapNote": "Kawasan Tolo, Kabupaten Jeneponto."
+  },
+  {
+    "id": "her-013",
+    "slug": "benteng-bontobangun",
+    "title": "Benteng Bontobangun",
+    "localName": "Benteng Bontobangun",
+    "kind": "situs-sejarah",
+    "categoryId": "sejarah",
+    "period": "Masa kerajaan lokal Selayar",
+    "preservationStatus": "Tercatat sebagai cagar budaya Sulawesi Selatan",
+    "regionIds": [
+      "selayar"
+    ],
+    "summary": "Benteng pesisir di Bontobangun, Selayar, bekas pertahanan menghadapi ancaman bajak laut.",
+    "content": "Benteng Bontobangun berada di Kelurahan Bontobangun, Kecamatan Bontoharu, Kabupaten Kepulauan Selayar, dan tercatat sebagai cagar budaya. Benteng ini dibangun di dekat pantai untuk mengawasi lalu lintas pelayaran di sekitar Pulau Selayar, wilayah yang sejak lama menjadi jalur dagang antara Sulawesi Selatan, Flores, dan Nusa Tenggara. Dindingnya tersusun dari batu karang dan batu gunung, memanfaatkan posisi tanah yang lebih tinggi. Selain sebagai pertahanan, kawasan benteng dipercaya menjadi bagian dari pusat pemerintahan kerajaan lokal Selayar pada masa lampau.",
+    "mediaIds": [
+      "med-060"
+    ],
+    "sourceIds": [
+      "src-002",
+      "src-006"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:00:00Z",
+    "lat": -6.1,
+    "lng": 120.48,
+    "mapNote": "Kelurahan Bontobangun, Kecamatan Bontoharu, Kepulauan Selayar."
+  },
+  {
+    "id": "her-014",
+    "slug": "situs-buntu-lebani",
+    "title": "Situs Buntu Lebani",
+    "localName": "Buntu Lebani",
+    "kind": "situs-sejarah",
+    "categoryId": "sejarah",
+    "period": "Masa prasejarah–klasik",
+    "preservationStatus": "Tercatat sebagai cagar budaya Sulawesi Selatan",
+    "regionIds": [
+      "luwu"
+    ],
+    "summary": "Situs arkeologi di Belopa Utara, Luwu, dengan liang batu dan jejak permukiman masa lampau.",
+    "content": "Situs Buntu Lebani terletak di Kampung Tanete Sarangallo, Kelurahan Seppon, Kecamatan Belopa Utara, Kabupaten Luwu, dan termasuk dalam daftar cagar budaya Sulawesi Selatan. Situs ini berupa liang batu (karomate) pada bukit yang diperkirakan digunakan sebagai tempat penguburan pada masa lampau. Keberadaannya penting karena wilayah Luwu merupakan salah satu pusat peradaban awal di Sulawesi Selatan yang kemudian berkembang menjadi Kerajaan Luwu dengan pengaruh maritim dan perdagangan rempah. Penelitian arkeologi di kawasan ini membantu menjelaskan hubungan antara tradisi penguburan batu, permukiman pesisir, dan masuknya pengaruh Islam ke pedalaman Luwu.",
+    "mediaIds": [
+      "med-061"
+    ],
+    "sourceIds": [
+      "src-002",
+      "src-006"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:00:00Z",
+    "lat": -3.38,
+    "lng": 120.36,
+    "mapNote": "Kampung Tanete Sarangallo, Kelurahan Seppon, Belopa Utara, Luwu."
+  },
+  {
+    "id": "her-015",
+    "slug": "benteng-wotu",
+    "title": "Benteng Wotu",
+    "localName": "Benteng Wotu",
+    "kind": "situs-sejarah",
+    "categoryId": "sejarah",
+    "period": "Masa Kedatuan Luwu",
+    "preservationStatus": "Tercatat sebagai cagar budaya Sulawesi Selatan",
+    "regionIds": [
+      "luwutimur"
+    ],
+    "summary": "Kompleks benteng tua di Wotu, Luwu Timur, penjaga jalur perdagangan Teluk Bone.",
+    "content": "Benteng Wotu terletak di Desa Lampenai, Kecamatan Wotu, Kabupaten Luwu Timur, dan tercatat sebagai cagar budaya. Kawasan ini merupakan kompleks pertahanan tua yang di dalamnya juga terdapat sumur tua dan makam Syekh Muhammad Al-Jufri, penanda masuknya Islam di wilayah Wotu. Wotu dahulu menjadi salah satu simpul kekuasaan di bawah pengaruh Kedatuan Luwu yang menguasai jalur perdagangan antara Teluk Bone dan kawasan Danau Towuti. Sisa struktur benteng kini menjadi bukti bahwa kawasan Luwu Timur telah memiliki sistem pertahanan dan permukiman yang tertata sejak masa lampau.",
+    "mediaIds": [
+      "med-062"
+    ],
+    "sourceIds": [
+      "src-002",
+      "src-006"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:00:00Z",
+    "lat": -2.6,
+    "lng": 120.8,
+    "mapNote": "Desa Lampenai, Kecamatan Wotu, Luwu Timur."
+  },
+  {
+    "id": "her-016",
+    "slug": "rumah-adat-banua-sulu",
+    "title": "Rumah Adat Banua Sulu",
+    "localName": "Banua Sulu",
+    "kind": "perkampungan-adat",
+    "categoryId": "rumah-adat",
+    "period": "Masa masyarakat Luwu Utara",
+    "preservationStatus": "Tercatat sebagai cagar budaya Sulawesi Selatan",
+    "regionIds": [
+      "luwuutara"
+    ],
+    "summary": "Rumah adat bangsawan Luwu di Masamba, Luwu Utara, dengan arsitektur panggung kayu.",
+    "content": "Rumah Adat Banua Sulu berada di Jalan H. Lapapa, Kelurahan Bone, Kecamatan Masamba, Kabupaten Luwu Utara, dan tercatat sebagai cagar budaya. Bangunannya merupakan rumah tradisional bangsawan Luwu yang berfungsi sebagai kediaman sekaligus tempat penyelenggaraan acara adat. Strukturnya berupa rumah panggung kayu dengan atap miring dan teras terbuka, menyesuaikan iklim basah serta kebutuhan masyarakat agraris di pedalaman Luwu. Pada 2024 sebagian bangunan mengalami kebakaran, tetapi kerangka dan kawasan cagar budayanya tetap menjadi rujukan sejarah dan identitas masyarakat Masamba.",
+    "mediaIds": [
+      "med-063"
+    ],
+    "sourceIds": [
+      "src-002",
+      "src-006"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:00:00Z",
+    "lat": -2.55,
+    "lng": 120.33,
+    "mapNote": "Jalan H. Lapapa, Kelurahan Bone, Kecamatan Masamba, Luwu Utara."
+  },
+  {
+    "id": "her-017",
+    "slug": "rumah-adat-arajang-segeri",
+    "title": "Rumah Adat Arajang Segeri",
+    "localName": "Bola Arajang Segeri",
+    "kind": "perkampungan-adat",
+    "categoryId": "rumah-adat",
+    "period": "Masa Kerajaan Segeri",
+    "preservationStatus": "Tercatat sebagai cagar budaya Sulawesi Selatan",
+    "regionIds": [
+      "pangkep"
+    ],
+    "summary": "Rumah adat di Segeri, Pangkep, tempat penyimpanan arajang dan pusat tradisi Bissu.",
+    "content": "Rumah Adat Arajang Segeri terletak di Kecamatan Segeri, Kabupaten Pangkajene dan Kepulauan, dan tercatat sebagai cagar budaya. Arajang adalah benda pusaka kerajaan yang dianggap memiliki kekuatan sakral, sehingga tempat penyimpanannya dibangun dengan tata ruang dan aturan adat khusus. Kawasan Segeri juga dikenal sebagai salah satu pusat komunitas Bissu, pemimpin spiritual Bugis-Makassar yang menjaga tradisi arajang. Rumah adat ini menjadi bukti bahwa di samping masjid dan istana, ruang ritual memegang peranan penting dalam kehidupan masyarakat Pangkep.",
+    "mediaIds": [
+      "med-064"
+    ],
+    "sourceIds": [
+      "src-002",
+      "src-006"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:00:00Z",
+    "lat": -4.6,
+    "lng": 119.58,
+    "mapNote": "Kecamatan Segeri, Kabupaten Pangkajene dan Kepulauan."
+  },
+  {
+    "id": "her-018",
+    "slug": "saoraja-bungi",
+    "title": "Saoraja Bungi",
+    "localName": "Saoraja Bungi",
+    "kind": "perkampungan-adat",
+    "categoryId": "rumah-adat",
+    "period": "Pertengahan abad ke-19",
+    "preservationStatus": "Tercatat sebagai cagar budaya Sulawesi Selatan",
+    "regionIds": [
+      "pinrang"
+    ],
+    "summary": "Saoraja Bungi di Pinrang, bekas pusat Kerajaan Batulappa dengan rumah bangsawan Bugis yang megah.",
+    "content": "Saoraja Bungi terletak di Kecamatan Duampanua, Kabupaten Pinrang, dan tercatat sebagai cagar budaya. Saoraja adalah sebutan untuk rumah bangsawan Bugis yang berukuran lebih besar daripada rumah rakyat biasa, dengan tiang kayu tinggi, atap pelana berlapis, dan ukiran pada bagian depan. Saoraja Bungi dibangun menjelang pertengahan abad ke-19 ketika pusat Kerajaan Batulappa dipindahkan ke Bungi pada masa pemerintahan Baso Puang Museng. Rumah ini dahulu menjadi kediaman raja sekaligus tempat musyawarah adat dan penyambutan tamu penting, dan kini menjadi salah satu rujukan sejarah lokal Pinrang.",
+    "mediaIds": [
+      "med-065"
+    ],
+    "sourceIds": [
+      "src-002",
+      "src-006"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:00:00Z",
+    "lat": -3.7,
+    "lng": 119.55,
+    "mapNote": "Kecamatan Duampanua, Kabupaten Pinrang."
+  },
+  {
+    "id": "her-019",
+    "slug": "rumah-adat-massepe",
+    "title": "Rumah Adat Massepe",
+    "localName": "Bola Massepe",
+    "kind": "perkampungan-adat",
+    "categoryId": "rumah-adat",
+    "period": "Masa Kerajaan Sidenreng",
+    "preservationStatus": "Tercatat sebagai cagar budaya Sulawesi Selatan",
+    "regionIds": [
+      "sidrap"
+    ],
+    "summary": "Rumah adat di Massepe, Sidrap, saksi sejarah pusat pemerintahan Sidenreng.",
+    "content": "Rumah Adat Massepe berada di Kelurahan Massepe, Kecamatan Tellu Limpoe, Kabupaten Sidenreng Rappang, dan tercatat sebagai cagar budaya. Massepe merupakan salah satu pusat pemerintahan Kerajaan Sidenreng, sehingga kawasan ini menyimpan bangunan-bangunan adat yang berkaitan dengan keluarga bangsawan. Rumahnya berbentuk panggung dengan tiang kayu, teras depan, dan atap pelana yang menjadi ciri arsitektur Bugis. Selain sebagai hunian, rumah adat ini dahulu dipakai untuk pertemuan adat dan penyimpanan benda pusaka, dan kini menjadi salah satu rujukan sejarah lokal Sidrap.",
+    "mediaIds": [
+      "med-066"
+    ],
+    "sourceIds": [
+      "src-002",
+      "src-006"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:00:00Z",
+    "lat": -3.95,
+    "lng": 119.85,
+    "mapNote": "Kelurahan Massepe, Kecamatan Tellu Limpoe, Sidenreng Rappang."
+  },
+  {
+    "id": "her-020",
+    "slug": "benteng-balangnipa",
+    "title": "Benteng Balangnipa",
+    "localName": "Benteng Balangnipa",
+    "kind": "situs-sejarah",
+    "categoryId": "sejarah",
+    "period": "Masa kerajaan lokal Sinjai",
+    "preservationStatus": "Tercatat sebagai cagar budaya Sulawesi Selatan",
+    "regionIds": [
+      "sinjai"
+    ],
+    "summary": "Benteng Balangnipa di Sinjai Utara, benteng pertahanan yang menghadap Sungai Tangka.",
+    "content": "Benteng Balangnipa terletak di Dusun Tokinjong, Kelurahan Balangnipa, Kecamatan Sinjai Utara, Kabupaten Sinjai. Bagian depan benteng menghadap Sungai Tangka yang bermuara di Teluk Bone, sehingga posisinya strategis untuk mengawasi jalur air menuju permukiman. Nama Balangnipa berasal dari bahasa Bugis, yaitu balang dan nipa, yang berkaitan dengan kondisi tanah di sekitarnya. Benteng ini dahulu menjadi bagian dari pertahanan kerajaan lokal Sinjai dan kini tercatat sebagai cagar budaya yang penting bagi sejarah pesisir timur Sulawesi Selatan.",
+    "mediaIds": [
+      "med-067"
+    ],
+    "sourceIds": [
+      "src-002",
+      "src-006"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:00:00Z",
+    "lat": -5.12,
+    "lng": 120.25,
+    "mapNote": "Kelurahan Balangnipa, Kecamatan Sinjai Utara, Sinjai."
+  },
+  {
+    "id": "her-021",
+    "slug": "benteng-pattojo",
+    "title": "Benteng Pattojo",
+    "localName": "Benteng Pattojo",
+    "kind": "situs-sejarah",
+    "categoryId": "sejarah",
+    "period": "Masa Kedatuan Pattojo",
+    "preservationStatus": "Tercatat sebagai cagar budaya Sulawesi Selatan",
+    "regionIds": [
+      "soppeng"
+    ],
+    "summary": "Benteng Pattojo di Soppeng, sisa pertahanan kedatuan agraris di pedalaman Bugis.",
+    "content": "Benteng Pattojo terletak di Kecamatan Liliriaja, Kabupaten Soppeng, dan tercatat sebagai cagar budaya. Kawasan benteng merupakan pusat Kedatuan Pattojo, salah satu wilayah otonom yang kemudian menjadi bagian dari Kerajaan Soppeng. Soppeng merupakan kerajaan Bugis yang kekuatannya bertumpu pada pertanian dan persekutuan adat, sehingga benteng berfungsi melindungi pusat permukiman dan lumbung padi. Struktur benteng memanfaatkan batu dan tanah dengan parit di beberapa sisi. Sisa-sisa Benteng Pattojo menjadi bukti bagaimana kerajaan pedalaman membangun pertahanan tanpa bergantung pada laut.",
+    "mediaIds": [
+      "med-068"
+    ],
+    "sourceIds": [
+      "src-002",
+      "src-006"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:00:00Z",
+    "lat": -4.35,
+    "lng": 119.95,
+    "mapNote": "Kecamatan Liliriaja, Kabupaten Soppeng."
+  },
+  {
+    "id": "her-022",
+    "slug": "benteng-sanrobone",
+    "title": "Benteng Sanrobone",
+    "localName": "Benteng Sanrobone",
+    "kind": "situs-sejarah",
+    "categoryId": "sejarah",
+    "period": "Abad ke-17",
+    "preservationStatus": "Tercatat sebagai cagar budaya Sulawesi Selatan",
+    "regionIds": [
+      "takalar"
+    ],
+    "summary": "Benteng Sanrobone di Takalar, pusat pertahanan Kerajaan Sanrobone pada masa Perang Makassar.",
+    "content": "Benteng Sanrobone terletak di Kelurahan Sanrobone, Kecamatan Sanrobone, Kabupaten Takalar, dan tercatat sebagai cagar budaya. Sanrobone adalah kerajaan kecil di pesisir selatan yang menjalin hubungan erat dengan Kesultanan Gowa. Pada abad ke-17, benteng ini menjadi bagian dari jaringan pertahanan menghadapi VOC dan pasukan sekutu Bone selama Perang Makassar. Dinding benteng tersusun dari batu karang, sementara di sekitarnya terdapat kompleks makam raja-raja Sanrobone. Kawasan ini kini menjadi salah satu tujuan wisata sejarah di Takalar.",
+    "mediaIds": [
+      "med-069"
+    ],
+    "sourceIds": [
+      "src-002",
+      "src-006"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:00:00Z",
+    "lat": -5.45,
+    "lng": 119.4,
+    "mapNote": "Kelurahan Sanrobone, Kecamatan Sanrobone, Takalar."
+  },
+  {
+    "id": "her-023",
+    "slug": "kuburan-batu-dan-rumah-adat-lemo",
+    "title": "Kuburan Batu dan Rumah Adat Lemo",
+    "localName": "Lemo",
+    "kind": "situs-sejarah",
+    "categoryId": "sejarah",
+    "period": "Masa masyarakat Toraja (berlanjut hingga kini)",
+    "preservationStatus": "Situs budaya Toraja; dikelola sebagai objek wisata budaya",
+    "regionIds": [
+      "tanatoraja"
+    ],
+    "summary": "Tebing kuburan batu dan tau-tau di Lemo, Tana Toraja, dengan rumah adat Toraja di sekitarnya.",
+    "content": "Kuburan Batu dan Rumah Adat Lemo terletak di Lemo, Kabupaten Tana Toraja. Tebing batu Lemo digunakan sebagai tempat penguburan orang Toraja, dengan liang-liang yang dipahat pada dinding cadas dan tau-tau, patung kayu yang menggambarkan orang yang telah meninggal, diletakkan di depan liang. Tradisi ini berkaitan dengan keyakinan bahwa arwah leluhur harus dihormati dan hubungannya dengan keluarga yang masih hidup tetap dijaga. Di sekitar tebing terdapat rumah adat Toraja (tongkonan) dan lumbung padi, sehingga Lemo menjadi satu kesatuan lanskap budaya yang memperlihatkan keterkaitan antara rumah, makam, dan siklus kehidupan.",
+    "mediaIds": [
+      "med-038"
+    ],
+    "sourceIds": [
+      "src-001",
+      "src-006"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:00:00Z",
+    "lat": -3,
+    "lng": 119.85,
+    "mapNote": "Lemo, Kabupaten Tana Toraja."
+  },
+  {
+    "id": "her-024",
+    "slug": "istana-datu-luwu",
+    "title": "Istana Datu Luwu",
+    "localName": "Saoraja Datu Luwu",
+    "kind": "situs-sejarah",
+    "categoryId": "sejarah",
+    "period": "Masa Kerajaan Luwu",
+    "preservationStatus": "Tercatat sebagai cagar budaya Sulawesi Selatan",
+    "regionIds": [
+      "palopo"
+    ],
+    "summary": "Istana Datu Luwu di Palopo, pusat kekuasaan kerajaan maritim tertua di Sulawesi Selatan.",
+    "content": "Istana Datu Luwu berada di Kota Palopo dan tercatat sebagai cagar budaya. Kerajaan Luwu dianggap sebagai salah satu kerajaan tertua di Sulawesi Selatan, dengan wilayah pengaruh dari Teluk Bone hingga pegunungan di utara. Istana ini menjadi pusat pemerintahan Datu Luwu, tempat pengambilan keputusan politik, penerimaan tamu kerajaan, dan penyimpanan regalia. Letaknya berdekatan dengan Masjid Tua Palopo, menandakan kedekatan antara pusat kekuasaan dan pusat keagamaan setelah masuknya Islam. Bangunan dan kawasan bekas istana kini menjadi bagian penting dari identitas sejarah masyarakat Palopo dan Luwu.",
+    "mediaIds": [
+      "med-070"
+    ],
+    "sourceIds": [
+      "src-002",
+      "src-006"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:00:00Z",
+    "lat": -3,
+    "lng": 120.2,
+    "mapNote": "Kawasan istana Datu Luwu, Kota Palopo."
+  },
+  {
+    "id": "her-025",
+    "slug": "monumen-cinta-sejati-habibie-ainun",
+    "title": "Monumen Cinta Sejati Habibie Ainun",
+    "localName": "Monumen Cinta Sejati",
+    "kind": "situs-sejarah",
+    "categoryId": "sejarah",
+    "period": "2015–sekarang",
+    "preservationStatus": "Monumen kota; dikelola pemerintah daerah",
+    "regionIds": [
+      "parepare"
+    ],
+    "summary": "Monumen di Parepare yang mengenang kisah cinta Presiden B. J. Habibie dan Hasri Ainun Besari.",
+    "content": "Monumen Cinta Sejati Habibie Ainun berdiri di Kota Parepare, kampung halaman Presiden ketiga Republik Indonesia, B. J. Habibie. Monumen ini dibuat untuk mengenang cinta Habibie kepada istrinya, Hasri Ainun Besari, sekaligus menginspirasi warga Parepare. Peresmiannya bertepatan dengan peringatan ulang tahun pernikahan pasangan tersebut yang ke-53. Patung pasangan itu digambarkan sedang duduk berdampingan, dikelilingi taman dan ruang terbuka publik. Selain menjadi ikon kota, monumen ini sering dikunjungi wisatawan sebagai simbol kesetiaan dan kisah cinta yang menjadi bagian dari sejarah modern Sulawesi Selatan.",
+    "mediaIds": [
+      "med-039"
+    ],
+    "sourceIds": [
+      "src-002",
+      "src-004"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:00:00Z",
+    "lat": -4.01,
+    "lng": 119.63,
+    "mapNote": "Kota Parepare."
+  }
+]

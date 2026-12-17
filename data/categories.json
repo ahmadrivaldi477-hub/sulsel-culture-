@@ -1,0 +1,42 @@
+[
+  {
+    "id": "suku",
+    "name": "Suku & Etnis",
+    "description": "Kelompok etnis di Sulawesi Selatan, seperti Bugis, Makassar, Toraja, Mandar, Luwu, dan Selayar."
+  },
+  {
+    "id": "bahasa",
+    "name": "Bahasa Daerah & Aksara",
+    "description": "Bahasa daerah Sulawesi Selatan dan aksara tradisionalnya, terutama aksara Lontara."
+  },
+  {
+    "id": "rumah-adat",
+    "name": "Rumah Adat",
+    "description": "Arsitektur tradisional seperti Bola Ugi (Bugis), Balla Lompoa (Makassar), dan Tongkonan (Toraja)."
+  },
+  {
+    "id": "pakaian",
+    "name": "Pakaian Tradisional",
+    "description": "Busana adat, kain tenun lipa' sabbe (sarung sutra Bugis), dan aksesori tradisional."
+  },
+  {
+    "id": "kuliner",
+    "name": "Kuliner",
+    "description": "Makanan dan minuman khas Sulawesi Selatan serta cara penyajiannya."
+  },
+  {
+    "id": "kesenian",
+    "name": "Kesenian",
+    "description": "Tarian, musik, lagu, dan seni pertunjukan tradisional."
+  },
+  {
+    "id": "adat-istiadat",
+    "name": "Adat & Istiadat",
+    "description": "Upacara adat, sistem kekerabatan, dan nilai-nilai masyarakat adat."
+  },
+  {
+    "id": "sejarah",
+    "name": "Sejarah",
+    "description": "Kerajaan-kerajaan, tokoh, dan peristiwa penting dalam sejarah Sulawesi Selatan."
+  }
+]

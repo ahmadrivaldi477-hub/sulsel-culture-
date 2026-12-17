@@ -1,0 +1,1095 @@
+[
+  {
+    "id": "cul-001",
+    "slug": "suku-bugis",
+    "title": "Suku Bugis",
+    "localName": "To Ugi'",
+    "categoryId": "suku",
+    "regionIds": [
+      "bone",
+      "wajo",
+      "soppeng",
+      "barru",
+      "sidrap",
+      "sinjai",
+      "parepare",
+      "bulukumba",
+      "luwutimur"
+    ],
+    "summary": "Kelompok etnis terbesar di Sulawesi Selatan yang dikenal sebagai pelaut dan pedagang ulung.",
+    "content": "Suku Bugis adalah kelompok etnis terbesar di Sulawesi Selatan, mendiami kawasan Bone, Wajo, Soppeng, Sidrap, dan Pinrang. Mereka dikenal sebagai pelaut dan pedagang yang tangguh, menyebar ke seluruh Nusantara bahkan Asia Tenggara. Bahasa mereka, Basa Ugi, ditulis dengan aksara Lontara yang kaya akan karya sastra seperti epos I La Galigo. Sistem kekerabatan Bugis bersifat bilateral; masyarakatnya mengenal stratifikasi sosial (arung/bangsawan, to maradeka/rakyat merdeka, ata/hamba). Nilai utama yang dijunjung adalah siri' (harga diri) dan pesse (solidaritas). Perahu Pinisi yang terkenal di dunia adalah salah satu warisan maritim Suku Bugis.",
+    "mediaIds": [
+      "med-019"
+    ],
+    "sourceIds": [
+      "src-001"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-10T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-11T09:00:00Z"
+  },
+  {
+    "id": "cul-002",
+    "slug": "suku-makassar",
+    "title": "Suku Makassar",
+    "localName": "Mangkasara'",
+    "categoryId": "suku",
+    "regionIds": [
+      "gowa",
+      "takalar",
+      "makassar",
+      "bantaeng",
+      "jeneponto",
+      "selayar"
+    ],
+    "summary": "Kelompok etnis utama di kawasan pesisir selatan Sulawesi Selatan, pewaris Kerajaan Gowa.",
+    "content": "Suku Makassar mendiami kawasan pesisir selatan Sulawesi Selatan, terutama Gowa, Takalar, Jeneponto, dan Kota Makassar. Mereka adalah pewaris kebudayaan Kerajaan Gowa yang pernah menjadi kekuatan maritim terbesar di kawasan timur Nusantara pada abad ke-17. Bahasa Makassar (Basa Mangkasara') menggunakan aksara Lontara variannya sendiri. Nilai budaya utamanya adalah siri' na pesse—harga diri dan empati sosial. Pakaian adat wanitanya yang terkenal adalah Baju Bodo, busana tertua di dunia yang berbentuk kotak dengan bahan kain tipis berwarna-warni. Tradisi bahari mereka tercermin dalam seni pembuatan perahu Pinisi.",
+    "mediaIds": [
+      "med-020"
+    ],
+    "sourceIds": [
+      "src-001"
+    ],
+    "featured": true,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-10T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-11T09:00:00Z"
+  },
+  {
+    "id": "cul-003",
+    "slug": "suku-toraja",
+    "title": "Suku Toraja",
+    "localName": "To Toraja",
+    "categoryId": "suku",
+    "regionIds": [
+      "tanatoraja",
+      "torautara"
+    ],
+    "summary": "Kelompok etnis pegunungan Sulawesi Selatan yang terkenal dengan upacara adat dan arsitektur Tongkonan.",
+    "content": "Suku Toraja mendiami kawasan pegunungan di Kabupaten Tana Toraja dan Toraja Utara. Mereka dikenal dunia melalui upacara kematian Rambu Solo' yang megah, serta arsitektur Tongkonan—rumah adat beratap melengkung seperti perahu yang dihiasi ukiran Pa'rinding bermotif geometris. Kepercayaan asli mereka disebut Aluk To Dolo (aturan leluhur). Masyarakat Toraja juga mengenal tradisi Rambu Tuka' (upacara syukuran/pernikahan) dan Ma'nene' (menghormati jenazah leluhur). Pariwisata budaya di Toraja kini menjadi salah satu yang terkemuka di Indonesia.",
+    "mediaIds": [
+      "med-021"
+    ],
+    "sourceIds": [
+      "src-001"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-10T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-11T09:00:00Z"
+  },
+  {
+    "id": "cul-004",
+    "slug": "bahasa-bugis",
+    "title": "Bahasa Bugis",
+    "localName": "Basa Ugi",
+    "categoryId": "bahasa",
+    "regionIds": [
+      "bone",
+      "wajo",
+      "soppeng"
+    ],
+    "summary": "Bahasa daerah utama masyarakat Bugis, ditulis dengan aksara Lontara, dengan sekitar 4 juta penutur.",
+    "content": "Bahasa Bugis (Basa Ugi) adalah bahasa yang digunakan sekitar 4–5 juta orang, terutama di Bone, Wajo, Soppeng, Sidrap, Pinrang, dan daerah rantau Bugis di seluruh Nusantara. Bahasa ini secara tradisional ditulis dengan aksara Lontara (Urupu Sulapa' Eppa'). Dialek utamanya meliputi dialek Bone, Wajo, Soppeng, Pinrang, Sidrap, dan Luwu. Karya sastra Bugis yang paling terkenal adalah I La Galigo—sebuah epos yang dianggap sebagai karya sastra terpanjang di dunia, mengisahkan penciptaan alam dan kehidupan manusia pertama bernama Sawerigading.",
+    "mediaIds": [
+      "med-007"
+    ],
+    "sourceIds": [
+      "src-001",
+      "src-003"
+    ],
+    "featured": true,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-10T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-11T09:00:00Z"
+  },
+  {
+    "id": "cul-005",
+    "slug": "bahasa-makassar",
+    "title": "Bahasa Makassar",
+    "localName": "Basa Mangkasara'",
+    "categoryId": "bahasa",
+    "regionIds": [
+      "gowa",
+      "takalar",
+      "makassar"
+    ],
+    "summary": "Bahasa daerah masyarakat Makassar dengan sekitar 2 juta penutur di pesisir selatan Sulawesi Selatan.",
+    "content": "Bahasa Makassar (Basa Mangkasara') dituturkan oleh sekitar 2 juta orang di Kota Makassar, Gowa, Takalar, Jeneponto, dan Kepulauan Selayar. Bahasa ini memiliki sistem penulisan aksara Lontara variannya sendiri yang disebut Lontara Makassar atau Jangang-jangang. Naskah-naskah sejarah penting seperti Lontara Patturioloang (kronik kerajaan) ditulis dalam bahasa ini. Bahasa Makassar berkerabat dengan Bahasa Bugis namun merupakan bahasa yang berbeda dengan sistem fonologi dan kosakata yang khas.",
+    "mediaIds": [
+      "med-035",
+      "med-029"
+    ],
+    "sourceIds": [
+      "src-001",
+      "src-003"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-10T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-11T09:00:00Z"
+  },
+  {
+    "id": "cul-006",
+    "slug": "bahasa-toraja",
+    "title": "Bahasa Toraja",
+    "localName": "Basa Tae'",
+    "categoryId": "bahasa",
+    "regionIds": [
+      "tanatoraja",
+      "torautara"
+    ],
+    "summary": "Bahasa daerah masyarakat Toraja di kawasan pegunungan Sulawesi Selatan.",
+    "content": "Bahasa Toraja (Basa Tae' atau Basa Toraja Sa'dan) dituturkan oleh sekitar 500.000 orang di Tana Toraja dan Toraja Utara. Bahasa ini termasuk dalam rumpun bahasa Austronesia dan berkerabat dengan bahasa-bahasa di Sulawesi Selatan lainnya. Bahasa Toraja tidak memiliki aksara tersendiri; secara tradisional pengetahuan disampaikan secara lisan melalui nyanyian To Ma'badong, syair-syair ritual, dan cerita rakyat. Saat ini bahasa Toraja mulai dipelajari secara formal di sekolah-sekolah daerah sebagai upaya pelestarian.",
+    "mediaIds": [
+      "med-030"
+    ],
+    "sourceIds": [
+      "src-001",
+      "src-003"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-10T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-11T09:00:00Z"
+  },
+  {
+    "id": "cul-007",
+    "slug": "bola-ugi",
+    "title": "Rumah Adat Bola Ugi",
+    "localName": "Bola Ugi",
+    "categoryId": "rumah-adat",
+    "regionIds": [
+      "wajo",
+      "bone"
+    ],
+    "summary": "Rumah panggung kayu khas suku Bugis yang dibangun dengan sistem sambungan pasak tanpa paku.",
+    "content": "Bola Ugi adalah rumah adat suku Bugis yang dibangun di atas tiang-tiang kayu setinggi 2–3 meter. Konstruksinya menggunakan sistem sambungan pasak dan takikan tanpa paku besi—mengandalkan keahlian tukang kayu tradisional (panre bola). Rumah dibagi menjadi tiga bagian vertikal: rakkeang (loteng, tempat menyimpan padi dan pusaka), ale bola (ruang tengah untuk hunian), dan awa bola (kolong untuk ternak dan aktivitas kerajinan). Ornamen khas Bugis seperti sulur ranggong dan tanduk kerbau ditempatkan di bagian atap sebagai penanda status sosial pemilik. Rumah ini juga dirancang tahan terhadap gempa berkat strukturnya yang fleksibel.",
+    "mediaIds": [
+      "med-018"
+    ],
+    "sourceIds": [
+      "src-001",
+      "src-002"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-10T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-11T09:00:00Z"
+  },
+  {
+    "id": "cul-008",
+    "slug": "balla-lompoa",
+    "title": "Rumah Adat Balla Lompoa",
+    "localName": "Balla Lompoa",
+    "categoryId": "rumah-adat",
+    "regionIds": [
+      "gowa",
+      "takalar"
+    ],
+    "summary": "Istana adat Makassar yang kini berfungsi sebagai museum kebudayaan di Kabupaten Gowa.",
+    "content": "Balla Lompoa (Rumah Besar) adalah istana adat masyarakat Makassar yang berlokasi di Sungguminasa, Kabupaten Gowa. Dibangun pada masa Raja Gowa ke-35, I Mangimangi Daeng Matutu (1936), bangunan ini merupakan rumah panggung kayu dua lantai yang berdiri di atas 60 tiang kayu jati. Kini berfungsi sebagai Museum Balla Lompoa yang menyimpan koleksi benda pusaka kerajaan Gowa, termasuk mahkota emas, perhiasan kerajaan, naskah lontara, dan pakaian kebesaran. Atapnya menggunakan genteng merah khas dengan ornamen tanduk kerbau (silobo'). Kompleks ini masuk dalam daftar Cagar Budaya Nasional.",
+    "mediaIds": [
+      "med-014"
+    ],
+    "sourceIds": [
+      "src-001",
+      "src-002"
+    ],
+    "featured": true,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-10T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-11T09:00:00Z"
+  },
+  {
+    "id": "cul-009",
+    "slug": "tongkonan",
+    "title": "Rumah Adat Tongkonan",
+    "localName": "Tongkonan",
+    "categoryId": "rumah-adat",
+    "regionIds": [
+      "tanatoraja",
+      "torautara"
+    ],
+    "summary": "Rumah adat Toraja beratap melengkung khas, pusat kehidupan sosial dan ritual masyarakat Toraja.",
+    "content": "Tongkonan adalah rumah adat masyarakat Toraja yang menjadi ikon budaya Sulawesi Selatan. Cirinya yang paling khas adalah atap berbentuk pelana yang melengkung ke atas di kedua ujungnya (menyerupai perahu), serta deretan tanduk kerbau di bagian depan sebagai simbol status dan kekayaan keluarga. Dinding luar tongkonan dihiasi ukiran Pa'rinding bermotif geometris berwarna hitam, merah, kuning, dan putih, masing-masing dengan makna filosofis. Tongkonan bukan sekadar tempat tinggal—ia adalah pusat kehidupan adat, ritual, dan identitas klan (rumpun keluarga). Pendirian tongkonan memerlukan upacara adat dan melibatkan seluruh anggota keluarga besar.",
+    "mediaIds": [
+      "med-002"
+    ],
+    "sourceIds": [
+      "src-001",
+      "src-002"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-10T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-11T09:00:00Z"
+  },
+  {
+    "id": "cul-010",
+    "slug": "lipa-sabbe",
+    "title": "Tenun Lipa' Sabbe",
+    "localName": "Lipa' Sabbe",
+    "categoryId": "pakaian",
+    "regionIds": [
+      "wajo"
+    ],
+    "summary": "Sarung sutra tenun khas Bugis-Wajo; Sengkang adalah pusat penghasil terbaik di Indonesia.",
+    "content": "Lipa' Sabbe adalah sarung sutra tenun khas suku Bugis yang diproduksi terutama di Sengkang, ibu kota Kabupaten Wajo. Proses pembuatannya sangat rumit: benang sutra alami dipintal, dicelup dengan pewarna alami, lalu ditenun menggunakan alat tenun tradisional (ATBM). Motif-motifnya antara lain corak ballo (kotak-kotak), ballo renni, ballo lobang, dan wennang sesuai. Setiap motif memiliki makna tersendiri dan menunjukkan status sosial pemakainya. Lipa' Sabbe diakui sebagai produk unggulan Sulawesi Selatan dan telah diekspor ke berbagai negara. Harganya bervariasi dari ratusan ribu hingga puluhan juta rupiah untuk kualitas premium.",
+    "mediaIds": [
+      "med-004"
+    ],
+    "sourceIds": [
+      "src-002",
+      "src-004"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-10T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-11T09:00:00Z"
+  },
+  {
+    "id": "cul-011",
+    "slug": "baju-bodo",
+    "title": "Baju Bodo",
+    "localName": "Baju Bodo",
+    "categoryId": "pakaian",
+    "regionIds": [
+      "makassar",
+      "gowa"
+    ],
+    "summary": "Pakaian adat perempuan Makassar berbentuk segi empat longgar, dianggap salah satu busana tertua di dunia.",
+    "content": "Baju Bodo adalah pakaian adat perempuan suku Makassar yang berbentuk segi empat dengan lengan pendek dan bahan kain tipis semi-transparan (muslin atau sutra). Dianggap sebagai salah satu pakaian tertua di dunia yang masih digunakan. Warna baju bodo memiliki makna dan menunjukkan usia/status sosial pemakainya: jingga untuk anak-anak di bawah 10 tahun, merah untuk remaja 10–14 tahun, merah muda untuk wanita 17–25 tahun, putih untuk dukun/orang tua, hijau untuk bangsawan, ungu untuk wanita yang sudah menikah, dan hitam untuk wanita yang sudah lanjut usia. Baju Bodo dipadukan dengan sarung sutra dan perhiasan emas sebagai pelengkap.",
+    "mediaIds": [
+      "med-008"
+    ],
+    "sourceIds": [
+      "src-001",
+      "src-002"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-10T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-11T09:00:00Z"
+  },
+  {
+    "id": "cul-012",
+    "slug": "pakaian-adat-toraja",
+    "title": "Pakaian Adat Toraja",
+    "localName": "Kandaure",
+    "categoryId": "pakaian",
+    "regionIds": [
+      "tanatoraja",
+      "torautara"
+    ],
+    "summary": "Pakaian tradisional Toraja dengan ragam hias khas yang dipakai dalam upacara adat.",
+    "content": "Pakaian adat Toraja terdiri dari beberapa jenis bergantung pada jenis upacara. Pakaian perempuan Toraja yang paling dikenal adalah kandaure—hiasan kepala berbentuk mahkota manik-manik berwarna merah, kuning, dan hijau yang dipadukan dengan baju kurung bermotif geometris. Pria Toraja mengenakan baju pokko' (kemeja tradisional) dan lamba-lamba (kain sarung bermotif) beserta destar (ikat kepala) bermotif. Warna merah mendominasi pakaian adat Toraja sebagai simbol keberanian. Setiap motif ukiran Pa'rinding yang menghiasi pakaian memiliki makna filosofis yang berhubungan dengan alam dan kehidupan.",
+    "mediaIds": [
+      "med-031"
+    ],
+    "sourceIds": [
+      "src-001"
+    ],
+    "featured": true,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-10T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-11T09:00:00Z"
+  },
+  {
+    "id": "cul-013",
+    "slug": "coto-makassar",
+    "title": "Coto Makassar",
+    "localName": "Coto' Mangkasara'",
+    "categoryId": "kuliner",
+    "regionIds": [
+      "makassar",
+      "maros",
+      "pangkep"
+    ],
+    "summary": "Sup jeroan sapi berbumbu khas Makassar yang disajikan dengan burasa atau ketupat.",
+    "content": "Coto Makassar adalah kuliner ikonik kota Makassar berupa sup jeroan sapi (hati, usus, paru, jantung, dan daging) yang dimasak dalam bumbu kacang tanah yang kaya rempah. Kuahnya dimasak dalam waktu lama menggunakan kayu bakar dalam tungku tradisional bernama santan-santan. Bumbu utamanya meliputi kacang tanah goreng, bawang putih, jahe, serai, daun salam, dan berbagai rempah lokal. Disajikan dalam mangkuk kecil dengan taburan bawang goreng dan daun bawang, biasanya ditemani burasa (nasi ketan dibungkus daun pisang) atau ketupat. Warung coto sudah ada sejak abad ke-16 dan merupakan makanan yang dikonsumsi oleh semua kalangan masyarakat.",
+    "mediaIds": [
+      "med-005"
+    ],
+    "sourceIds": [
+      "src-004",
+      "src-002"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-10T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-11T09:00:00Z"
+  },
+  {
+    "id": "cul-014",
+    "slug": "es-pisang-ijo",
+    "title": "Es Pisang Ijo",
+    "localName": "Pisang Ijo",
+    "categoryId": "kuliner",
+    "regionIds": [
+      "makassar"
+    ],
+    "summary": "Minuman/dessert khas Makassar berupa pisang raja yang dibalut adonan tepung berwarna hijau pandan.",
+    "content": "Es Pisang Ijo adalah kuliner penutup khas Kota Makassar yang sangat populer, terutama saat Ramadan. Dibuat dari pisang raja yang dibalut adonan tepung beras berwarna hijau dari ekstrak daun pandan, lalu dikukus hingga matang. Disajikan dalam keadaan dingin dengan siraman bubur santan kental (srikaya), sirup merah, dan es serut di atasnya. Perpaduan rasa manis pisang, gurih santan, dan segar es menciptakan cita rasa yang unik dan menyegarkan. Es Pisang Ijo kini sudah dikenal di seluruh Indonesia dan sering menjadi oleh-oleh khas dari Makassar.",
+    "mediaIds": [
+      "med-015"
+    ],
+    "sourceIds": [
+      "src-004"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-10T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-11T09:00:00Z"
+  },
+  {
+    "id": "cul-015",
+    "slug": "kapurung",
+    "title": "Kapurung",
+    "localName": "Pugalu",
+    "categoryId": "kuliner",
+    "regionIds": [
+      "palopo",
+      "luwu",
+      "luwutimur",
+      "luwuutara"
+    ],
+    "summary": "Makanan tradisional kawasan Luwu berbahan sagu yang dicelupkan ke kuah sayur atau ikan.",
+    "content": "Kapurung (disebut Pugalu dalam bahasa Luwu) adalah makanan pokok tradisional masyarakat kawasan Luwu—meliputi Kota Palopo, Kabupaten Luwu, Luwu Utara, dan Luwu Timur. Dibuat dari tepung sagu yang diolah dengan cara diaduk dalam air mendidih hingga mengental dan kenyal, lalu dibentuk bulat-bulat kecil menggunakan sendok. Kapurung disajikan dengan mencelupkannya ke dalam kuah sayur berisi kacang panjang, kangkung, tomat, terong, ikan teri goreng, dan ikan segar yang dimasak bersama asam dan bumbu. Teksturnya yang kenyal dengan kuah segar merupakan ciri khasnya. Kapurung kaya akan serat dan sumber karbohidrat yang baik.",
+    "mediaIds": [
+      "med-016"
+    ],
+    "sourceIds": [
+      "src-004"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-10T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-11T09:00:00Z"
+  },
+  {
+    "id": "cul-016",
+    "slug": "tari-pakarena",
+    "title": "Tari Pakarena",
+    "localName": "Pakkarena",
+    "categoryId": "kesenian",
+    "regionIds": [
+      "gowa",
+      "takalar"
+    ],
+    "summary": "Tarian tradisional perempuan Gowa yang lemah lembut, diiringi gendang dan suling Makassar.",
+    "content": "Tari Pakarena adalah tarian tradisional perempuan suku Makassar yang berasal dari Kerajaan Gowa. Kata 'pakarena' berasal dari 'karena' yang berarti 'bermain' dalam bahasa Makassar. Tarian ini dibawakan oleh sekelompok wanita berbusana adat Makassar lengkap (baju bodo, lipa' sabbe, dan perhiasan emas), dengan gerakan yang sangat lemah lembut, anggun, dan penuh makna filosofis. Setiap gerakan melambangkan rasa terima kasih kepada dunia atas, penjagaan batas antara dunia atas dan bawah, serta sikap kerendahan hati. Iringan musiknya menggunakan gandrang (gendang) dan puik-puik (alat tiup tradisional Makassar). Tari Pakarena telah ditetapkan sebagai Warisan Budaya Takbenda Indonesia.",
+    "mediaIds": [
+      "med-006"
+    ],
+    "sourceIds": [
+      "src-002",
+      "src-005"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-10T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-11T09:00:00Z"
+  },
+  {
+    "id": "cul-017",
+    "slug": "tari-paduppa",
+    "title": "Tari Paduppa",
+    "localName": "Paduppa",
+    "categoryId": "kesenian",
+    "regionIds": [
+      "bone",
+      "wajo",
+      "sidrap"
+    ],
+    "summary": "Tarian penyambutan tamu agung khas suku Bugis dengan membawa bosara (wadah makanan adat).",
+    "content": "Tari Paduppa adalah tarian penyambutan tamu agung yang berasal dari tradisi Bugis. Kata 'paduppa' berarti 'menyambut' atau 'menjemput' dalam bahasa Bugis. Tarian ini dibawakan oleh sekelompok wanita berbusana adat Bugis lengkap yang membawa bosara—wadah bundar berlapis kain dan bermotif khas yang berisi kue-kue tradisional (onde-onde, putu, dan kue bolu). Gerakan tarian menggambarkan keanggunan dan keramah-tamahan masyarakat Bugis dalam menerima tamu. Tari Paduppa biasanya ditampilkan dalam penyambutan pejabat negara, festival budaya, dan acara adat pernikahan. Busana yang dikenakan meliputi baju bodo emas, lipa' sabbe, dan aksesoris sanggul bunga.",
+    "mediaIds": [
+      "med-023"
+    ],
+    "sourceIds": [
+      "src-005"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-10T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-11T09:00:00Z"
+  },
+  {
+    "id": "cul-018",
+    "slug": "anging-mammiri",
+    "title": "Anging Mammiri",
+    "localName": "Anging Mammiri",
+    "categoryId": "kesenian",
+    "regionIds": [
+      "makassar",
+      "gowa"
+    ],
+    "summary": "Lagu daerah ikonik Sulawesi Selatan yang melambangkan kerinduan akan kampung halaman Makassar.",
+    "content": "Anging Mammiri (Angin Sepoi-sepoi) adalah lagu daerah paling ikonik dari Sulawesi Selatan, khususnya Kota Makassar. Lagu ini dinyanyikan dalam bahasa Makassar dan menggambarkan kerinduan mendalam akan kampung halaman, keindahan alam Makassar, dan semilir angin di tepi pantai Losari. Diciptakan berdasarkan tradisi lagu daerah Makassar yang sudah berusia ratusan tahun, Anging Mammiri kini telah diaransemen ulang dalam berbagai gaya musik modern tanpa kehilangan esensinya. Lagu ini sering dinyanyikan dalam acara resmi pemerintah daerah, penyambutan tamu, dan festival budaya sebagai representasi identitas budaya Sulawesi Selatan.",
+    "mediaIds": [
+      "med-022"
+    ],
+    "sourceIds": [
+      "src-005",
+      "src-002"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-10T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-11T09:00:00Z"
+  },
+  {
+    "id": "cul-019",
+    "slug": "rambu-solo",
+    "title": "Upacara Rambu Solo'",
+    "localName": "Rambu Solo'",
+    "categoryId": "adat-istiadat",
+    "regionIds": [
+      "tanatoraja",
+      "torautara"
+    ],
+    "summary": "Upacara pemakaman adat Toraja yang megah, berlangsung beberapa hari dengan penyembelihan kerbau.",
+    "content": "Rambu Solo' adalah upacara adat kematian masyarakat Toraja yang terkenal di seluruh dunia karena kemegahan dan keunikannya. Upacara ini berlangsung selama beberapa hari (bahkan bisa berminggu-minggu untuk bangsawan), melibatkan seluruh komunitas, dan menampilkan penyembelihan kerbau dan babi dalam jumlah besar sebagai bekal arwah ke alam baka. Jenazah kadang disimpan berminggu-minggu bahkan bertahun-tahun sambil menunggu kesiapan keluarga untuk menggelar upacara. Rangkaian ritualnya meliputi: Ma'palao (arak-arakan jenazah), Ma'badong (nyanyian ratapan), Sisemba (adu kaki), dan pemakaman di gua batu (liang batu) atau peti kayu berbentuk kerbau/babi. Rambu Solo' telah ditetapkan sebagai Warisan Budaya Takbenda UNESCO.",
+    "mediaIds": [
+      "med-024"
+    ],
+    "sourceIds": [
+      "src-001",
+      "src-005"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-10T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-11T09:00:00Z"
+  },
+  {
+    "id": "cul-020",
+    "slug": "rambu-tuka",
+    "title": "Upacara Rambu Tuka'",
+    "localName": "Rambu Tuka'",
+    "categoryId": "adat-istiadat",
+    "regionIds": [
+      "tanatoraja",
+      "torautara"
+    ],
+    "summary": "Upacara adat syukuran masyarakat Toraja untuk pernikahan, panen, dan peresmian Tongkonan.",
+    "content": "Rambu Tuka' adalah upacara adat yang bersifat sukacita dalam tradisi Toraja, kebalikan dari Rambu Solo' (upacara kematian). Kata 'tuka' berarti 'naik' atau 'mengarah ke timur/matahari'. Upacara ini diadakan untuk peristiwa bahagia seperti pernikahan, panen raya, pelantikan pemimpin adat, dan peresmian tongkonan baru. Rangkaian ritualnya meliputi: Ma'bua' (upacara pesta besar), Maro (upacara pengobatan/penyembuhan), Merok (upacara untuk memulai tongkonan baru), dan Ma'parendeng (pesta syukuran panen). Pesta diiringi musik tradisional, tarian, dan doa-doa kepada leluhur. Masyarakat bergotong royong menyiapkan makanan dalam jumlah besar untuk seluruh tamu.",
+    "mediaIds": [
+      "med-028"
+    ],
+    "sourceIds": [
+      "src-001",
+      "src-005"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-10T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-11T09:00:00Z"
+  },
+  {
+    "id": "cul-021",
+    "slug": "mappadendang",
+    "title": "Mappadendang",
+    "localName": "Mappadendang",
+    "categoryId": "adat-istiadat",
+    "regionIds": [
+      "wajo",
+      "bone"
+    ],
+    "summary": "Ritual syukuran panen padi suku Bugis yang melibatkan musik lesung dan tarian bersama.",
+    "content": "Mappadendang adalah tradisi syukuran panen padi (tudang sipulung) masyarakat Bugis yang dilakukan setelah musim panen selesai. Ritual ini melibatkan sekelompok pria dan wanita yang menumbuk lesung (alu) secara bergantian dengan irama ritmis, menghasilkan bunyi 'dendang' yang merdu. Gerakan menumbuk yang terkoordinasi ini sekaligus menjadi tarian kolektif yang bermakna rasa syukur kepada Yang Maha Kuasa atas hasil bumi. Mappadendang biasanya diadakan di halaman rumah atau lapangan terbuka, dan menjadi ajang silaturahmi masyarakat desa. Di Wajo, festival Mappadendang digelar secara rutin setiap tahun dan menjadi daya tarik wisata budaya.",
+    "mediaIds": [
+      "med-017"
+    ],
+    "sourceIds": [
+      "src-005",
+      "src-003"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-10T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-11T09:00:00Z"
+  },
+  {
+    "id": "cul-022",
+    "slug": "kesultanan-gowa",
+    "title": "Kesultanan Gowa",
+    "localName": "Karaeng Gowa",
+    "categoryId": "sejarah",
+    "regionIds": [
+      "gowa",
+      "makassar"
+    ],
+    "summary": "Kerajaan Islam terbesar di Sulawesi Selatan yang berjaya pada abad ke-16 hingga 17.",
+    "content": "Kesultanan Gowa adalah kerajaan Islam terbesar di Sulawesi Selatan yang berpusat di kawasan Gowa (kini Kabupaten Gowa dan sebagian Kota Makassar). Pada masa kejayaannya di abad ke-16 dan 17 di bawah Sultan Hasanuddin (1653–1669), Gowa menguasai perdagangan di kawasan timur Nusantara dan menjadi rival utama VOC Belanda. Sultan Hasanuddin—dijuluki 'Ayam Jantan dari Timur'—berjuang gigih melawan penjajahan Belanda dalam Perang Makassar (1666–1669). Peninggalan Kesultanan Gowa antara lain: Benteng Somba Opu, Museum Balla Lompoa, Masjid Tua Katangka, dan makam Sultan Hasanuddin di Katangka.",
+    "mediaIds": [
+      "med-033"
+    ],
+    "sourceIds": [
+      "src-001",
+      "src-006"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-10T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-11T09:00:00Z"
+  },
+  {
+    "id": "cul-023",
+    "slug": "kerajaan-bone",
+    "title": "Kerajaan Bone",
+    "localName": "Arung Palakka",
+    "categoryId": "sejarah",
+    "regionIds": [
+      "bone"
+    ],
+    "summary": "Kerajaan Bugis terbesar di Sulawesi Selatan yang terkenal melalui pahlawan Arung Palakka.",
+    "content": "Kerajaan Bone adalah kerajaan Bugis terbesar dan terkuat di Sulawesi Selatan. Didirikan sekitar abad ke-14 dan mencapai puncak kekuasaannya di bawah Arung Palakka (1672–1696) yang bersekutu dengan VOC Belanda dalam melawan Kesultanan Gowa. Kerajaan Bone dikenal dengan sistem pemerintahan yang teratur dan nilai budaya Bugis yang tinggi. Peninggalannya antara lain: Museum Lapawawoi (koleksi pusaka kerajaan), Kompleks Makam Raja-Raja Bone, dan naskah-naskah lontara sejarah yang kaya. Kota Watampone adalah ibu kota bersejarah Kerajaan Bone yang kini menjadi ibu kota Kabupaten Bone.",
+    "mediaIds": [
+      "med-032"
+    ],
+    "sourceIds": [
+      "src-001",
+      "src-006"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-10T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-11T09:00:00Z"
+  },
+  {
+    "id": "cul-024",
+    "slug": "kerajaan-luwu",
+    "title": "Kerajaan Luwu",
+    "localName": "Datu Luwu",
+    "categoryId": "sejarah",
+    "regionIds": [
+      "luwu",
+      "palopo",
+      "luwuutara"
+    ],
+    "summary": "Kerajaan tertua di Sulawesi Selatan yang dianggap sebagai asal-usul peradaban Bugis dalam epos I La Galigo.",
+    "content": "Kerajaan Luwu dianggap sebagai kerajaan paling tua di Sulawesi Selatan dan memiliki kedudukan spiritual yang sangat tinggi dalam budaya Bugis-Makassar. Dalam epos I La Galigo, Luwu digambarkan sebagai tempat turunnya manusia pertama (Batara Guru) dari kayangan. Meski tidak memiliki kekuatan militer sebesar Gowa atau Bone, Kerajaan Luwu sangat dihormati secara kultural oleh semua kerajaan di Sulawesi Selatan. Pemimpin Luwu bergelar 'Datu'. Peninggalan bersejarahnya meliputi Mesjid Tua Palopo (1604), Museum Batara Guru, dan kompleks istana Luwu di Kota Palopo.",
+    "mediaIds": [
+      "med-010"
+    ],
+    "sourceIds": [
+      "src-001",
+      "src-006"
+    ],
+    "featured": true,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-10T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-11T09:00:00Z"
+  },
+  {
+    "id": "cul-025",
+    "slug": "suku-mandar",
+    "title": "Suku Mandar",
+    "localName": "To Mandar",
+    "categoryId": "suku",
+    "regionIds": [
+      "pinrang"
+    ],
+    "summary": "Kelompok etnis pelaut ulung dari pesisir barat Sulawesi Selatan, terkenal dengan Perahu Sandeq.",
+    "content": "Suku Mandar adalah kelompok etnis yang mendiami pesisir barat Sulawesi Selatan (kini sebagian masuk Sulawesi Barat). Masyarakat Mandar dikenal sebagai pelaut tangguh dan nelayan ulung yang menguasai Selat Makassar. Warisan bahari mereka yang paling ikonik adalah Perahu Sandeq—perahu layar bercadik tunggal yang sangat ramping dan cepat, digunakan dalam festival lomba layar tradisional. Bahasa Mandar (Basa Mandaq) ditulis dengan aksara Lontara variannya sendiri dan memiliki tradisi sastra kaya berupa nyanyian kalindaqdaq (pantun Mandar). Suku Mandar juga dikenal dengan produksi sutra Mandar dan tenun tradisionalnya.",
+    "mediaIds": [
+      "med-009"
+    ],
+    "sourceIds": [
+      "src-001"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-17T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-17T09:00:00Z"
+  },
+  {
+    "id": "cul-026",
+    "slug": "suku-enrekang",
+    "title": "Suku Duri / Enrekang",
+    "localName": "To Duri",
+    "categoryId": "suku",
+    "regionIds": [
+      "enrekang"
+    ],
+    "summary": "Kelompok etnis pegunungan Enrekang yang berbahasa Duri dan terkenal dengan kerajinan anyaman.",
+    "content": "Masyarakat Enrekang terdiri dari beberapa sub-kelompok etnis, yang terbesar adalah To Duri yang mendiami pegunungan Kabupaten Enrekang. Bahasa Duri (Basa Duri) adalah bahasa Austronesia yang berbeda dari Bugis dan Makassar, namun terpengaruh keduanya. Kabupaten Enrekang dikenal sebagai penghasil keju tradisional unik yang disebut 'dangke'—dibuat dari susu kerbau yang digumpalkan dengan getah pepaya. Masyarakat Enrekang juga terampil dalam kerajinan anyaman bambu dan tenun tradisional. Kawasan wisata Pegunungan Nona dan Buttu Kabobong (Gunung Nona) di Enrekang menjadi daya tarik tersendiri.",
+    "mediaIds": [
+      "med-026"
+    ],
+    "sourceIds": [
+      "src-001"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-17T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-17T09:00:00Z"
+  },
+  {
+    "id": "cul-027",
+    "slug": "pa-buno-ma-nene",
+    "title": "Ritual Ma'Nene'",
+    "localName": "Ma'Nene'",
+    "categoryId": "adat-istiadat",
+    "regionIds": [
+      "torautara",
+      "tanatoraja"
+    ],
+    "summary": "Ritual unik Toraja Utara yang membersihkan dan mengganti pakaian jenazah leluhur setiap tiga tahun.",
+    "content": "Ma'Nene' adalah ritual adat unik masyarakat Toraja Utara yang dilakukan setiap tiga tahun sekali, biasanya pada bulan Agustus. Dalam ritual ini, jenazah leluhur yang sudah dimakamkan dikeluarkan dari peti atau liang batu, dibersihkan, dipakaikan baju baru yang rapi, dan diajak 'berjalan-jalan' di sekitar kampung sebelum dikembalikan ke tempat peristirahatan terakhirnya. Ritual ini merupakan wujud penghormatan kepada leluhur dan keyakinan bahwa hubungan antara yang masih hidup dengan yang telah meninggal tidak terputus. Ma'Nene' menarik perhatian wisatawan dan media internasional sebagai salah satu tradisi paling unik di dunia.",
+    "mediaIds": [
+      "med-027"
+    ],
+    "sourceIds": [
+      "src-001",
+      "src-005"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-17T09:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-17T09:00:00Z"
+  },
+  {
+    "id": "cul-028",
+    "slug": "barongko",
+    "title": "Barongko",
+    "localName": "Barongko",
+    "categoryId": "kuliner",
+    "regionIds": [
+      "gowa",
+      "takalar",
+      "parepare"
+    ],
+    "summary": "Kue tradisional Makassar dari pisang yang dikukus dalam daun pisang, manis dan lembut.",
+    "content": "Barongko adalah kue tradisional masyarakat Makassar dan Gowa yang dibuat dari pisang kepok matang yang dihaluskan, lalu dicampur dengan santan, telur, gula, dan sedikit tepung. Adonan dibungkus daun pisang dan dikukus hingga padat, sehingga menghasilkan tekstur lembut menyerupai puding. Rasanya manis dan gurih dengan aroma pisang serta santan yang kuat. Barongko biasanya disajikan pada acara keluarga, syukuran, dan pernikahan adat, dan kini juga dijual sebagai jajanan pasar di Makassar, Takalar, dan Parepare.",
+    "mediaIds": [
+      "med-040"
+    ],
+    "sourceIds": [
+      "src-001",
+      "src-004"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:00:00Z"
+  },
+  {
+    "id": "cul-029",
+    "slug": "coto-kuda",
+    "title": "Coto Kuda",
+    "localName": "Coto Kuda",
+    "categoryId": "kuliner",
+    "regionIds": [
+      "jeneponto"
+    ],
+    "summary": "Sup daging kuda berbumbu kacang khas Jeneponto, kerabat Coto Makassar dengan cita rasa lebih kuat.",
+    "content": "Coto Kuda adalah makanan khas Kabupaten Jeneponto yang menggunakan daging kuda sebagai bahan utama. Bumbunya mirip Coto Makassar, yaitu campuran kacang tanah sangrai, kelapa, ketumbar, dan rempah lain, tetapi daging kuda memberikan rasa dan aroma yang lebih kuat. Kuahnya dimasak lama hingga bumbu meresap, lalu disajikan bersama ketupat, burasa, atau nasi, dengan taburan bawang goreng dan sambal. Di Jeneponto, kuda memiliki nilai budaya tersendiri, dan Coto Kuda menjadi hidangan yang sering muncul pada acara keluarga maupun hari besar.",
+    "mediaIds": [
+      "med-041"
+    ],
+    "sourceIds": [
+      "src-001",
+      "src-004"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:00:00Z"
+  },
+  {
+    "id": "cul-030",
+    "slug": "nasu-palekko",
+    "title": "Nasu Palekko",
+    "localName": "Nasu Palekko",
+    "categoryId": "kuliner",
+    "regionIds": [
+      "pinrang",
+      "sidrap",
+      "wajo",
+      "bone"
+    ],
+    "summary": "Olahan daging bebek atau ayam berbumbu pedas khas Bugis, spesialisasi Pinrang dan Sidenreng Rappang.",
+    "content": "Nasu Palekko adalah masakan khas Bugis yang dibuat dari daging bebek atau ayam yang dimasak dengan bumbu pedas dan asam. Kata palekko merujuk pada rasa pedas yang kuat, berasal dari cabai, bawang putih, jahe, dan asam jawa atau cuka. Daging dimasak hingga empuk dan bumbu meresap, menghasilkan kuah kental berwarna gelap. Hidangan ini populer di Pinrang, Sidenreng Rappang, Wajo, dan Bone, dan biasanya disajikan bersama nasi hangat. Nasu Palekko sering menjadi menu wajib pada acara adat dan kenduri masyarakat Bugis.",
+    "mediaIds": [
+      "med-048"
+    ],
+    "sourceIds": [
+      "src-001",
+      "src-004"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:00:00Z"
+  },
+  {
+    "id": "cul-031",
+    "slug": "pa-piong",
+    "title": "Pa'piong",
+    "localName": "Pa'piong",
+    "categoryId": "kuliner",
+    "regionIds": [
+      "tanatoraja",
+      "torautara"
+    ],
+    "summary": "Hidangan Toraja berupa daging atau ikan berbumbu yang dimasak di dalam bambu.",
+    "content": "Pa'piong adalah hidangan tradisional Toraja yang dimasak dengan cara memasukkan daging, ikan, atau sayuran bersama bumbu ke dalam ruas bambu, lalu dibakar di atas api. Bambu berfungsi sebagai wadah sekaligus memberi aroma khas pada makanan. Bumbu yang digunakan biasanya bawang merah, bawang putih, cabai, jahe, dan daun jeruk, dicampur dengan santan atau minyak. Pa'piong sering disajikan pada upacara adat, syukuran keluarga, dan perayaan Rambu Tuka'. Cara memasaknya yang sederhana tetapi kaya rasa menjadikannya salah satu ikon kuliner Toraja.",
+    "mediaIds": [
+      "med-043"
+    ],
+    "sourceIds": [
+      "src-001",
+      "src-004"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:00:00Z"
+  },
+  {
+    "id": "cul-032",
+    "slug": "bassang",
+    "title": "Bassang",
+    "localName": "Bassang",
+    "categoryId": "kuliner",
+    "regionIds": [
+      "sinjai",
+      "bulukumba",
+      "makassar"
+    ],
+    "summary": "Bubur jagung bersantan yang gurih dan manis, sarapan tradisional masyarakat Bugis-Makassar.",
+    "content": "Bassang adalah bubur jagung khas Sulawesi Selatan yang dibuat dari jagung pipil atau beras jagung yang direbus hingga lunak, lalu dicampur santan kelapa dan sedikit gula. Teksturnya lembut dengan rasa gurih dari santan dan manis yang ringan. Bassang biasa disantap sebagai sarapan atau makanan penghangat pada pagi hari, kadang ditambah ketan hitam atau pisang. Di Sinjai, Bulukumba, dan Makassar, bassang masih dijual di pasar tradisional dan warung pagi, dan menjadi salah satu makanan rakyat yang bertahan meski banyak camilan modern bermunculan.",
+    "mediaIds": [
+      "med-044"
+    ],
+    "sourceIds": [
+      "src-001",
+      "src-004"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:00:00Z"
+  },
+  {
+    "id": "cul-033",
+    "slug": "dange",
+    "title": "Dange",
+    "localName": "Dange",
+    "categoryId": "kuliner",
+    "regionIds": [
+      "soppeng",
+      "sidrap"
+    ],
+    "summary": "Camilan Bugis dari ketan hitam dan kelapa parut yang dipanggang, renyah di luar dan legit di dalam.",
+    "content": "Dange adalah camilan tradisional Bugis yang dibuat dari beras ketan hitam, kelapa parut, dan gula merah. Adonan dicampur hingga rata, lalu dipanggang atau digoreng hingga permukaannya kecokelatan dan renyah, sementara bagian dalamnya tetap legit. Dange sering disajikan pada acara adat, syukuran panen, dan pertemuan keluarga, terutama di wilayah Soppeng dan Sidenreng Rappang. Rasanya manis, gurih, dan beraroma kelapa sangrai. Hingga kini dange masih dibuat secara rumahan dan dijual di pasar tradisional sebagai salah satu jajanan khas Bugis yang bertahan lintas generasi.",
+    "mediaIds": [
+      "med-045"
+    ],
+    "sourceIds": [
+      "src-001",
+      "src-004"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:00:00Z"
+  },
+  {
+    "id": "cul-034",
+    "slug": "kopi-kalosi",
+    "title": "Kopi Kalosi",
+    "localName": "Kopi Kalosi",
+    "categoryId": "kuliner",
+    "regionIds": [
+      "enrekang"
+    ],
+    "summary": "Kopi arabika dataran tinggi Kalosi, Enrekang, dengan aroma kuat dan sejarah perdagangan sejak masa kolonial.",
+    "content": "Kopi Kalosi adalah kopi arabika yang ditanam di dataran tinggi Kalosi, Kabupaten Enrekang, pada ketinggian sekitar 1.200–1.600 meter di atas permukaan laut. Kondisi tanah vulkanik dan suhu sejuk membuat biji kopi tumbuh lambat sehingga rasanya lebih kompleks, dengan keasaman sedang dan aroma rempah. Kopi dari kawasan ini telah diperdagangkan sejak masa kolonial melalui pelabuhan Parepare, dan namanya tercatat dalam jaringan perdagangan kopi dunia. Kini Kopi Kalosi menjadi salah satu komoditas unggulan Enrekang dan dijual dalam bentuk biji sangrai maupun bubuk.",
+    "mediaIds": [
+      "med-046"
+    ],
+    "sourceIds": [
+      "src-001",
+      "src-004"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:00:00Z"
+  },
+  {
+    "id": "cul-035",
+    "slug": "roti-hamai",
+    "title": "Roti Hamai",
+    "localName": "Roti Hamai",
+    "categoryId": "kuliner",
+    "regionIds": [
+      "bantaeng"
+    ],
+    "summary": "Roti tradisional Bantaeng berbahan tepung beras dan gula merah, dipanggang dan dibungkus daun pisang.",
+    "content": "Roti Hamai adalah roti tradisional khas Kabupaten Bantaeng yang dibuat dari campuran tepung beras, gula merah cair, dan sedikit pengembang. Adonan dipanggang dengan cara tradisional hingga matang, lalu dibungkus daun pisang sehingga aromanya lebih khas. Teksturnya lembut dengan rasa manis gula merah yang tidak berlebihan. Roti ini telah lama menjadi oleh-oleh khas Bantaeng dan sering dijual di toko-toko keluarga yang bertahan puluhan tahun. Meski sederhana, Roti Hamai memperlihatkan perpaduan kuliner lokal dengan kebiasaan memanggang roti yang berkembang sejak awal abad ke-20.",
+    "mediaIds": [
+      "med-049"
+    ],
+    "sourceIds": [
+      "src-001",
+      "src-004"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:00:00Z"
+  },
+  {
+    "id": "cul-036",
+    "slug": "lawara",
+    "title": "Lawara",
+    "localName": "Lawara",
+    "categoryId": "kuliner",
+    "regionIds": [
+      "barru",
+      "pangkep"
+    ],
+    "summary": "Sayur tradisional Bugis-Makassar dari jantung pisang, kelapa sangrai, dan ikan.",
+    "content": "Lawara adalah sayur tradisional masyarakat Bugis-Makassar yang dibuat dari jantung pisang, kelapa parut sangrai, dan ikan. Jantung pisang diiris tipis lalu direbus, kemudian dicampur dengan kelapa sangrai dan bumbu seperti bawang merah, cabai, dan asam. Di wilayah pesisir Barru dan Pangkep, lawara sering ditambah tiram atau hasil laut lain sehingga rasanya lebih gurih. Hidangan ini biasanya disajikan bersama nasi hangat dan ikan bakar. Lawara mencerminkan pola makan masyarakat pesisir yang memanfaatkan bahan lokal dari kebun dan laut.",
+    "mediaIds": [
+      "med-050"
+    ],
+    "sourceIds": [
+      "src-001",
+      "src-004"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:00:00Z"
+  },
+  {
+    "id": "cul-037",
+    "slug": "nasi-santan-ikan-bakar",
+    "title": "Nasi Santan Ikan Bakar",
+    "localName": "Nasi Santan",
+    "categoryId": "kuliner",
+    "regionIds": [
+      "selayar"
+    ],
+    "summary": "Nasi bersantan dengan ikan bakar segar dan sambal belimbing wuluh, hidangan khas Kepulauan Selayar.",
+    "content": "Nasi Santan Ikan Bakar adalah hidangan khas Kepulauan Selayar yang memadukan nasi yang dimasak dengan santan dan ikan laut segar yang dibakar. Ikan yang biasa digunakan antara lain baronang, katambak, kembung, atau kerapu, dibumbui lalu dibakar hingga harum. Hidangan ini disajikan dengan sambal berbahan dasar belimbing wuluh yang memberi rasa asam segar, sehingga menyeimbangkan gurihnya santan. Bagi masyarakat Selayar, kombinasi ini merupakan makanan sehari-hari sekaligus suguhan untuk tamu, dan mencerminkan kedekatan mereka dengan hasil laut.",
+    "mediaIds": [
+      "med-051"
+    ],
+    "sourceIds": [
+      "src-001",
+      "src-004"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:00:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:00:00Z"
+  },
+  {
+    "id": "cul-038",
+    "slug": "pajoge",
+    "title": "Tari Pajoge",
+    "localName": "Pajoge",
+    "categoryId": "kesenian",
+    "regionIds": [
+      "bone",
+      "wajo",
+      "soppeng",
+      "barru",
+      "sinjai",
+      "bantaeng",
+      "bulukumba",
+      "maros"
+    ],
+    "summary": "Tarian istana Bugis dari Bone yang menyebar ke banyak daerah, dibawakan dengan gerak lembut dan musik tradisional.",
+    "content": "Pajoge adalah tarian tradisional Bugis yang berkembang di lingkungan Kerajaan Bone dan menyebar ke Wajo, Soppeng, Barru, Sinjai, Bantaeng, Bulukumba, hingga Maros. Istilah pajoge berasal dari kata joge yang berarti tari. Tarian ini dahulu dibawakan oleh perempuan (pajoge makkunrai) di istana dan acara adat, dengan gerakan tangan dan langkah yang lembut diiringi musik tradisional Bugis. Di beberapa daerah dikenal pula pajoge angkong yang dibawakan laki-laki. Pajoge menjadi salah satu bukti jaringan budaya istana Bugis yang meluas ke daerah-daerah tetangga.",
+    "mediaIds": [
+      "med-047"
+    ],
+    "sourceIds": [
+      "src-001",
+      "src-006"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:30:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:30:00Z"
+  },
+  {
+    "id": "cul-039",
+    "slug": "angngaru",
+    "title": "Angngaru",
+    "localName": "Angngaru",
+    "categoryId": "adat-istiadat",
+    "regionIds": [
+      "gowa",
+      "takalar",
+      "jeneponto",
+      "makassar",
+      "parepare"
+    ],
+    "summary": "Tradisi sumpah setia masyarakat Makassar dari Gowa, diucapkan lantang sambil memegang badik.",
+    "content": "Angngaru adalah tradisi sumpah setia masyarakat Makassar yang berasal dari Gowa. Kata angngaru berakar pada aru yang berarti sumpah. Dahulu ikrar ini diucapkan oleh prajurit dan abdi raja di hadapan penguasa, dengan gaya bahasa puitis dan lantang sambil memegang badik. Isinya berupa kesetiaan, keberanian, dan kesiapan membela negeri. Kini Angngaru ditampilkan dalam penyambutan tamu, upacara adat, dan festival budaya di Gowa, Takalar, Jeneponto, Makassar, dan Parepare.",
+    "mediaIds": [
+      "med-052"
+    ],
+    "sourceIds": [
+      "src-001",
+      "src-004"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:30:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:30:00Z"
+  },
+  {
+    "id": "cul-040",
+    "slug": "tari-boda",
+    "title": "Tari Boda",
+    "localName": "Boda",
+    "categoryId": "kesenian",
+    "regionIds": [
+      "selayar"
+    ],
+    "summary": "Tarian tradisional Kepulauan Selayar yang dipentaskan pada acara adat dan malam purnama.",
+    "content": "Tari Boda adalah tarian tradisional Kepulauan Selayar yang sering dipentaskan pada acara adat dan perayaan tertentu, terutama saat bulan purnama. Gerakannya diilhami kehidupan masyarakat pesisir dan diiringi musik tradisional serta syair berbahasa Selayar. Tarian ini biasanya dibawakan secara berkelompok dan menjadi salah satu bentuk syukur atas hasil laut serta harapan akan keselamatan. Hingga kini Tari Boda masih dilestarikan oleh sanggar dan komunitas budaya di Selayar.",
+    "mediaIds": [
+      "med-053"
+    ],
+    "sourceIds": [
+      "src-001",
+      "src-004"
+    ],
+    "featured": false,
+    "isSample": false,
+    "status": "verified",
+    "createdBy": "admin",
+    "createdAt": "2026-11-18T12:30:00Z",
+    "verifiedBy": "admin",
+    "verifiedAt": "2026-11-18T12:30:00Z"
+  }
+]

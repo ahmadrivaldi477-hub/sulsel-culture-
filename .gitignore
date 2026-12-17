@@ -1,0 +1,19 @@
+# File rahasia — JANGAN ikut ke-upload ke GitHub
+js/config.local.js
+
+# Arsip lokal dan dokumen yang tidak ikut deploy
+arsip_tidak_untuk_github/
+*.docx
+~$*.docx
+
+# File sistem / sementara
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+
+# Editor & dependensi (kalau suatu saat dipakai)
+.vscode/
+node_modules/
+dist/

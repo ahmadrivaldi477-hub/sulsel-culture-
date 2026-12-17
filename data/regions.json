@@ -1,0 +1,434 @@
+[
+  {
+    "id": "bantaeng",
+    "name": "Kabupaten Bantaeng",
+    "type": "kabupaten",
+    "capital": "Bantaeng",
+    "code": "73.03",
+    "lat": -3.487,
+    "lng": 119.916,
+    "coordinateAccuracy": "approximate",
+    "mapLat": -5.4884,
+    "mapLng": 119.9871,
+    "bounds": [
+      119.853,
+      -5.588,
+      120.102,
+      -5.355
+    ]
+  },
+  {
+    "id": "barru",
+    "name": "Kabupaten Barru",
+    "type": "kabupaten",
+    "capital": "Barru",
+    "code": "73.11",
+    "lat": -4.008,
+    "lng": 119.617,
+    "coordinateAccuracy": "approximate",
+    "mapLat": -4.4415,
+    "mapLng": 119.6942,
+    "bounds": [
+      119.581,
+      -4.8,
+      119.823,
+      -4.067
+    ]
+  },
+  {
+    "id": "bone",
+    "name": "Kabupaten Bone",
+    "type": "kabupaten",
+    "capital": "Watampone",
+    "code": "73.08",
+    "lat": -4.338,
+    "lng": 120.333,
+    "coordinateAccuracy": "approximate",
+    "mapLat": -4.6952,
+    "mapLng": 120.129,
+    "bounds": [
+      119.696,
+      -5.14,
+      120.482,
+      -4.22
+    ]
+  },
+  {
+    "id": "bulukumba",
+    "name": "Kabupaten Bulukumba",
+    "type": "kabupaten",
+    "capital": "Ujung Bulu",
+    "code": "73.02",
+    "lat": -3.108,
+    "lng": 120.282,
+    "coordinateAccuracy": "approximate",
+    "mapLat": -5.4317,
+    "mapLng": 120.2354,
+    "bounds": [
+      119.955,
+      -5.681,
+      120.479,
+      -5.287
+    ]
+  },
+  {
+    "id": "enrekang",
+    "name": "Kabupaten Enrekang",
+    "type": "kabupaten",
+    "capital": "Enrekang",
+    "code": "73.16",
+    "lat": -3.583,
+    "lng": 119.783,
+    "coordinateAccuracy": "approximate",
+    "mapLat": -3.5038,
+    "mapLng": 119.8719,
+    "bounds": [
+      119.686,
+      -3.824,
+      120.098,
+      -3.24
+    ]
+  },
+  {
+    "id": "gowa",
+    "name": "Kabupaten Gowa",
+    "type": "kabupaten",
+    "capital": "Sungguminasa",
+    "code": "73.06",
+    "lat": -5.283,
+    "lng": 119.483,
+    "coordinateAccuracy": "approximate",
+    "mapLat": -5.3091,
+    "mapLng": 119.7189,
+    "bounds": [
+      119.363,
+      -5.57,
+      120.033,
+      -5.092
+    ]
+  },
+  {
+    "id": "jeneponto",
+    "name": "Kabupaten Jeneponto",
+    "type": "kabupaten",
+    "capital": "Bontosunggu",
+    "code": "73.04",
+    "lat": -3.61,
+    "lng": 119.53,
+    "coordinateAccuracy": "approximate",
+    "mapLat": -5.5676,
+    "mapLng": 119.6987,
+    "bounds": [
+      119.486,
+      -5.703,
+      119.937,
+      -5.387
+    ]
+  },
+  {
+    "id": "selayar",
+    "name": "Kabupaten Kepulauan Selayar",
+    "type": "kabupaten",
+    "capital": "Benteng",
+    "code": "73.01",
+    "lat": -6.879,
+    "lng": 120.502,
+    "coordinateAccuracy": "approximate",
+    "mapLat": -6.0932,
+    "mapLng": 120.4963,
+    "bounds": [
+      120.27,
+      -7.516,
+      121.84,
+      -5.739
+    ]
+  },
+  {
+    "id": "luwu",
+    "name": "Kabupaten Luwu",
+    "type": "kabupaten",
+    "capital": "Belopa",
+    "code": "73.17",
+    "lat": -3.045,
+    "lng": 120.055,
+    "coordinateAccuracy": "approximate",
+    "mapLat": -3.334,
+    "mapLng": 120.2152,
+    "bounds": [
+      119.872,
+      -3.667,
+      120.421,
+      -2.666
+    ]
+  },
+  {
+    "id": "luwutimur",
+    "name": "Kabupaten Luwu Timur",
+    "type": "kabupaten",
+    "capital": "Malili",
+    "code": "73.24",
+    "lat": -4.064,
+    "lng": 120.591,
+    "coordinateAccuracy": "approximate",
+    "mapLat": -2.5507,
+    "mapLng": 121.1387,
+    "bounds": [
+      120.472,
+      -3.013,
+      121.79,
+      -2.051
+    ]
+  },
+  {
+    "id": "luwuutara",
+    "name": "Kabupaten Luwu Utara",
+    "type": "kabupaten",
+    "capital": "Masamba",
+    "code": "73.22",
+    "lat": -2.55,
+    "lng": 120.317,
+    "coordinateAccuracy": "approximate",
+    "mapLat": -2.395,
+    "mapLng": 120.1608,
+    "bounds": [
+      119.628,
+      -2.917,
+      120.656,
+      -1.895
+    ]
+  },
+  {
+    "id": "maros",
+    "name": "Kabupaten Maros",
+    "type": "kabupaten",
+    "capital": "Turikale",
+    "code": "73.09",
+    "lat": -4.95,
+    "lng": 119.583,
+    "coordinateAccuracy": "approximate",
+    "mapLat": -5.0007,
+    "mapLng": 119.7246,
+    "bounds": [
+      119.466,
+      -5.211,
+      119.973,
+      -4.719
+    ]
+  },
+  {
+    "id": "pangkep",
+    "name": "Kabupaten Pangkajene dan Kepulauan",
+    "type": "kabupaten",
+    "capital": "Pangkajene",
+    "code": "73.10",
+    "lat": -4.85,
+    "lng": 119.667,
+    "coordinateAccuracy": "approximate",
+    "mapLat": -4.7906,
+    "mapLng": 119.6308,
+    "bounds": [
+      117.039,
+      -7.59,
+      119.81,
+      -4.557
+    ]
+  },
+  {
+    "id": "pinrang",
+    "name": "Kabupaten Pinrang",
+    "type": "kabupaten",
+    "capital": "Watang Sawitto",
+    "code": "73.15",
+    "lat": -3.983,
+    "lng": 119.867,
+    "coordinateAccuracy": "approximate",
+    "mapLat": -3.6221,
+    "mapLng": 119.5999,
+    "bounds": [
+      119.43,
+      -4.043,
+      119.785,
+      -3.254
+    ]
+  },
+  {
+    "id": "sidrap",
+    "name": "Kabupaten Sidenreng Rappang",
+    "type": "kabupaten",
+    "capital": "Pangkajene Sidenreng",
+    "code": "73.14",
+    "lat": -3.99,
+    "lng": 119.825,
+    "coordinateAccuracy": "approximate",
+    "mapLat": -3.8073,
+    "mapLng": 119.9713,
+    "bounds": [
+      119.664,
+      -4.133,
+      120.331,
+      -3.483
+    ]
+  },
+  {
+    "id": "sinjai",
+    "name": "Kabupaten Sinjai",
+    "type": "kabupaten",
+    "capital": "Balangnipa",
+    "code": "73.07",
+    "lat": -3.683,
+    "lng": 120.117,
+    "coordinateAccuracy": "approximate",
+    "mapLat": -5.2103,
+    "mapLng": 120.1346,
+    "bounds": [
+      119.929,
+      -5.356,
+      120.428,
+      -5.038
+    ]
+  },
+  {
+    "id": "soppeng",
+    "name": "Kabupaten Soppeng",
+    "type": "kabupaten",
+    "capital": "Watansoppeng",
+    "code": "73.12",
+    "lat": -4.083,
+    "lng": 119.883,
+    "coordinateAccuracy": "approximate",
+    "mapLat": -4.3389,
+    "mapLng": 119.8922,
+    "bounds": [
+      119.706,
+      -4.539,
+      120.096,
+      -4.098
+    ]
+  },
+  {
+    "id": "takalar",
+    "name": "Kabupaten Takalar",
+    "type": "kabupaten",
+    "capital": "Pattallassang",
+    "code": "73.05",
+    "lat": -5.417,
+    "lng": 119.633,
+    "coordinateAccuracy": "approximate",
+    "mapLat": -5.4121,
+    "mapLng": 119.4919,
+    "bounds": [
+      119.19,
+      -5.606,
+      119.647,
+      -5.214
+    ]
+  },
+  {
+    "id": "tanatoraja",
+    "name": "Kabupaten Tana Toraja",
+    "type": "kabupaten",
+    "capital": "Makale",
+    "code": "73.18",
+    "lat": -3.083,
+    "lng": 119.85,
+    "coordinateAccuracy": "approximate",
+    "mapLat": -3.1084,
+    "mapLng": 119.7124,
+    "bounds": [
+      119.371,
+      -3.374,
+      120.044,
+      -2.74
+    ]
+  },
+  {
+    "id": "torautara",
+    "name": "Kabupaten Toraja Utara",
+    "type": "kabupaten",
+    "capital": "Rantepao",
+    "code": "73.26",
+    "lat": -2.967,
+    "lng": 119.975,
+    "coordinateAccuracy": "approximate",
+    "mapLat": -2.888,
+    "mapLng": 119.869,
+    "bounds": [
+      119.675,
+      -3.187,
+      120.086,
+      -2.611
+    ]
+  },
+  {
+    "id": "wajo",
+    "name": "Kabupaten Wajo",
+    "type": "kabupaten",
+    "capital": "Sengkang",
+    "code": "73.13",
+    "lat": -4.133,
+    "lng": 120.033,
+    "coordinateAccuracy": "approximate",
+    "mapLat": -4.0066,
+    "mapLng": 120.171,
+    "bounds": [
+      119.887,
+      -4.286,
+      120.441,
+      -3.65
+    ]
+  },
+  {
+    "id": "makassar",
+    "name": "Kota Makassar",
+    "type": "kota",
+    "capital": "—",
+    "code": "73.71",
+    "lat": -5.148,
+    "lng": 119.433,
+    "coordinateAccuracy": "approximate",
+    "mapLat": -5.1366,
+    "mapLng": 119.4661,
+    "bounds": [
+      119.262,
+      -5.233,
+      119.543,
+      -5.006
+    ]
+  },
+  {
+    "id": "palopo",
+    "name": "Kota Palopo",
+    "type": "kota",
+    "capital": "—",
+    "code": "73.73",
+    "lat": -2.992,
+    "lng": 120.2,
+    "coordinateAccuracy": "approximate",
+    "mapLat": -2.9806,
+    "mapLng": 120.1478,
+    "bounds": [
+      120.048,
+      -3.087,
+      120.233,
+      -2.887
+    ]
+  },
+  {
+    "id": "parepare",
+    "name": "Kota Parepare",
+    "type": "kota",
+    "capital": "—",
+    "code": "73.72",
+    "lat": -3.996,
+    "lng": 119.633,
+    "coordinateAccuracy": "approximate",
+    "mapLat": -4.0291,
+    "mapLng": 119.6613,
+    "bounds": [
+      119.617,
+      -4.079,
+      119.715,
+      -3.961
+    ]
+  }
+]

@@ -1,0 +1,76 @@
+{
+  "intro": {
+    "title": "Aksara Lontara (Urupu Sulapa' Eppa')",
+    "description": "Aksara Lontara adalah aksara tradisional Sulawesi Selatan yang dipakai untuk menulis bahasa Bugis, Makassar, dan Mandar. Aksara ini termasuk abugida: setiap huruf melambangkan suku kata dengan vokal bawaan /a/, dan vokalnya diubah dengan tanda diakritik. Blok Unicode-nya bernama Buginese (U+1A00–U+1A1F)."
+  },
+  "letters": [
+    { "id": "ka", "char": "ᨀ", "unicode": "U+1A00", "transliteration": "ka", "note": "" },
+    { "id": "ga", "char": "ᨁ", "unicode": "U+1A01", "transliteration": "ga", "note": "" },
+    { "id": "nga", "char": "ᨂ", "unicode": "U+1A02", "transliteration": "nga", "note": "" },
+    { "id": "ngka", "char": "ᨃ", "unicode": "U+1A03", "transliteration": "ngka", "note": "Huruf pranasal" },
+    { "id": "pa", "char": "ᨄ", "unicode": "U+1A04", "transliteration": "pa", "note": "" },
+    { "id": "ba", "char": "ᨅ", "unicode": "U+1A05", "transliteration": "ba", "note": "" },
+    { "id": "ma", "char": "ᨆ", "unicode": "U+1A06", "transliteration": "ma", "note": "" },
+    { "id": "mpa", "char": "ᨇ", "unicode": "U+1A07", "transliteration": "mpa", "note": "Huruf pranasal" },
+    { "id": "ta", "char": "ᨈ", "unicode": "U+1A08", "transliteration": "ta", "note": "" },
+    { "id": "da", "char": "ᨉ", "unicode": "U+1A09", "transliteration": "da", "note": "" },
+    { "id": "na", "char": "ᨊ", "unicode": "U+1A0A", "transliteration": "na", "note": "" },
+    { "id": "nra", "char": "ᨋ", "unicode": "U+1A0B", "transliteration": "nra", "note": "Huruf pranasal" },
+    { "id": "ca", "char": "ᨌ", "unicode": "U+1A0C", "transliteration": "ca", "note": "" },
+    { "id": "ja", "char": "ᨍ", "unicode": "U+1A0D", "transliteration": "ja", "note": "" },
+    { "id": "nya", "char": "ᨎ", "unicode": "U+1A0E", "transliteration": "nya", "note": "" },
+    { "id": "nca", "char": "ᨏ", "unicode": "U+1A0F", "transliteration": "nca", "note": "Huruf pranasal (sering dialihaksarakan 'nca')" },
+    { "id": "ya", "char": "ᨐ", "unicode": "U+1A10", "transliteration": "ya", "note": "" },
+    { "id": "ra", "char": "ᨑ", "unicode": "U+1A11", "transliteration": "ra", "note": "" },
+    { "id": "la", "char": "ᨒ", "unicode": "U+1A12", "transliteration": "la", "note": "" },
+    { "id": "wa", "char": "ᨓ", "unicode": "U+1A13", "transliteration": "wa", "note": "" },
+    { "id": "sa", "char": "ᨔ", "unicode": "U+1A14", "transliteration": "sa", "note": "" },
+    { "id": "a", "char": "ᨕ", "unicode": "U+1A15", "transliteration": "a", "note": "Pembawa vokal" },
+    { "id": "ha", "char": "ᨖ", "unicode": "U+1A16", "transliteration": "ha", "note": "Tambahan belakangan (pengaruh bahasa Arab)" }
+  ],
+  "vowelSigns": [
+    { "id": "i", "char": "ᨗ", "unicode": "U+1A17", "sound": "i", "localName": "tetti' riase' / titti' i rate", "position": "after" },
+    { "id": "u", "char": "ᨘ", "unicode": "U+1A18", "sound": "u", "localName": "tetti' riawa / titti' i rawa", "position": "after" },
+    { "id": "e-acute", "char": "ᨙ", "unicode": "U+1A19", "sound": "é (e)", "localName": "kecce' riolo / ana' ri olo", "position": "before (tanda ini ditulis di depan huruf saat ditampilkan)" },
+    { "id": "o", "char": "ᨚ", "unicode": "U+1A1A", "sound": "o", "localName": "kecce' rimunri / ana' ri boko", "position": "after" },
+    { "id": "e-schwa", "char": "ᨛ", "unicode": "U+1A1B", "sound": "e (ə)", "localName": "kecce' riase' / anca'", "position": "after" }
+  ],
+  "punctuation": [
+    { "id": "pallawa", "char": "᨞", "unicode": "U+1A1E", "name": "pallawa (passimbang)", "function": "Penanda jeda, mirip koma atau titik" },
+    { "id": "end-of-section", "char": "᨟", "unicode": "U+1A1F", "name": "penanda akhir bagian", "function": "Menandai akhir bagian teks pada beberapa naskah tradisional" }
+  ],
+  "examples": [
+    {
+      "lontara": "ᨒᨚᨈᨑ",
+      "latin": "Lontara'",
+      "note": "Konsonan akhir -n tidak ditulis dalam aksara, sehingga dibaca lotara -> lontara berdasarkan konteks."
+    },
+    {
+      "lontara": "ᨔᨘᨒᨓᨙᨔᨗ",
+      "latin": "Sulawesi",
+      "note": "Perhatikan tanda é (ᨙ) yang tampil di depan huruf wa, dan tanda i (ᨗ) di akhir."
+    },
+    {
+      "lontara": "ᨔᨘᨑᨛᨁᨒᨗᨁᨚ",
+      "latin": "Sure' Galigo",
+      "note": "Judul epik tradisional Bugis. Tanda e (ᨛ) mengubah ra menjadi re'."
+    },
+    {
+      "lontara": "ᨔᨑ",
+      "latin": "sara / sara' / sarang",
+      "note": "Contoh ambiguitas: satu tulisan yang sama bisa dibaca beberapa kata karena konsonan akhir tidak ditulis."
+    }
+  ],
+  "limitations": [
+    "Konsonan akhir suku kata (koda) secara tradisional tidak ditulis; pembaca harus menebaknya dari konteks.",
+    "Naskah tradisional ditulis tanpa spasi antarkata (scriptio continua).",
+    "Tanda vokal é (U+1A19) ditulis di depan huruf saat ditampilkan, meski dalam penyimpanan teks digital urutannya setelah huruf.",
+    "Huruf pranasal (ngka, mpa, nra, nca) dipakai dalam bahan Bugis dan tidak dipakai konsisten oleh juru tulis tradisional.",
+    "Transliterasi otomatis Latin -> Lontara di situs ini hanya perkiraan per suku kata dan tidak menangani ambiguitas koda; selalu periksa hasilnya dengan sumber rujukan."
+  ],
+  "sources": [
+    "Artikel 'Lontara script', Wikipedia bahasa Inggris (tabel huruf, tanda vokal, dan tanda baca) — https://en.wikipedia.org/wiki/Buginese_script",
+    "Pelafalan 23 aksara dasar — audio Sipakalebbi.id: https://sipakalebbi.id/tts (direkam oleh Sipakalebbi; hak dan izin penggunaan ulang perlu dikonfirmasi)",
+    "Blok Unicode 'Buginese' U+1A00–U+1A1F — https://www.unicode.org/charts/PDF/U1A00.pdf"
+  ]
+}

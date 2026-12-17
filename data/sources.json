@@ -1,0 +1,62 @@
+[
+  {
+    "id": "src-001",
+    "title": "Wikipedia — Sulawesi Selatan",
+    "author": "Wikimedia Foundation",
+    "year": "",
+    "publisher": "Wikipedia bahasa Indonesia",
+    "url": "https://id.wikipedia.org/wiki/Sulawesi_Selatan",
+    "type": "situs-web",
+    "note": "Tautan rujukan umum; periksa detail fakta dengan sumber primer/akademik."
+  },
+  {
+    "id": "src-002",
+    "title": "Dinas Kebudayaan dan Pariwisata Provinsi Sulawesi Selatan",
+    "author": "",
+    "year": "",
+    "publisher": "Pemerintah Provinsi Sulawesi Selatan",
+    "url": "https://disbudpar.sulselprov.go.id/",
+    "type": "situs-web",
+    "note": "Situs resmi pemerintah daerah; gunakan halaman spesifik yang relevan saat verifikasi."
+  },
+  {
+    "id": "src-003",
+    "title": "Balai Pelestarian Cagar Budaya Sulawesi Selatan (Kemendikbud)",
+    "author": "",
+    "year": "",
+    "publisher": "Kementerian Kebudayaan Republik Indonesia",
+    "url": "https://kebudayaan.kemdikbud.go.id/bpcbsulsel/",
+    "type": "situs-web",
+    "note": "Rujukan resmi cagar budaya; cek halaman/berita yang sesuai dengan entri."
+  },
+  {
+    "id": "src-004",
+    "title": "Wikipedia — Budaya Sulawesi Selatan",
+    "author": "Wikimedia Foundation",
+    "year": "",
+    "publisher": "Wikipedia bahasa Indonesia",
+    "url": "https://id.wikipedia.org/wiki/Budaya_Sulawesi_Selatan",
+    "type": "situs-web",
+    "note": "Tautan pengantar; konfirmasi informasi spesifik dengan sumber lain."
+  },
+  {
+    "id": "src-005",
+    "title": "YouTube — Video budaya Sulawesi Selatan",
+    "author": "",
+    "year": "",
+    "publisher": "YouTube",
+    "url": "https://www.youtube.com/results?search_query=budaya+Sulawesi+Selatan",
+    "type": "video",
+    "note": "Tautan pencarian video; pilih video yang sumbernya jelas sebelum dijadikan rujukan."
+  },
+  {
+    "id": "src-006",
+    "title": "Sistem Registrasi Nasional Cagar Budaya / Budaya Kita",
+    "author": "",
+    "year": "",
+    "publisher": "Kementerian Kebudayaan Republik Indonesia",
+    "url": "https://referensi.data.kemendikdasmen.go.id/budayakita/cagarbudaya",
+    "type": "situs-web",
+    "note": "Direktori cagar budaya; cari nama situs/warisan yang sesuai."
+  }
+]

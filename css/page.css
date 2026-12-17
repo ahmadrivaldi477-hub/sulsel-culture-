@@ -1,0 +1,255 @@
+/* =========================================================
+   page.css — Gaya bersama halaman publik:
+   ensiklopedia, detail, pencarian, dan warisan.
+   ========================================================= */
+
+/* ---------- Kepala halaman + breadcrumb ---------- */
+.page-head { margin-block: 1.5rem 1rem; }
+.page-head p { max-width: 640px; }
+
+/* ---------- Bilah filter ---------- */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+  background: var(--color-paper);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+  padding: 0.75rem 0.9rem;
+  margin-bottom: 1.5rem;
+}
+
+.filter-bar .select, .filter-bar .input { width: auto; min-width: 170px; }
+
+.filter-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-ink-soft);
+  margin-right: 0.35rem;
+}
+
+.result-count { margin-left: auto; font-size: 0.85rem; color: var(--color-ink-soft); }
+
+/* Chip kategori */
+.chip-row { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 1.5rem; }
+
+/* ---------- Halaman detail ---------- */
+.detail-layout {
+  display: grid;
+  gap: 2rem;
+  margin-block: 1.5rem;
+}
+
+@media (min-width: 880px) {
+  .detail-layout { grid-template-columns: 2fr 1fr; align-items: start; }
+}
+
+.detail-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.detail-title-row h1 { margin: 0; }
+
+.detail-local-name {
+  font-family: var(--font-heading);
+  font-style: italic;
+  color: var(--color-ink-soft);
+  font-size: 1.1rem;
+  margin: 0 0 0.6rem;
+}
+
+.detail-summary {
+  font-size: 1.08rem;
+  color: var(--color-ink);
+  border-left: 4px solid var(--color-gold);
+  padding-left: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.detail-content p { line-height: 1.8; }
+
+/* Panel samping (aside) */
+.detail-aside {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.aside-box {
+  background: var(--color-paper);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+  padding: 1.1rem 1.25rem;
+}
+
+.aside-box h2 { font-size: 1rem; margin-bottom: 0.6rem; }
+
+.aside-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.aside-list a { text-decoration: none; }
+.aside-list a:hover { text-decoration: underline; }
+
+/* Info baris kecil: label tebal + nilai */
+.meta-row { display: flex; gap: 0.5rem; font-size: 0.92rem; }
+.meta-row dt { font-weight: 600; white-space: nowrap; color: var(--color-ink-soft); }
+.meta-row dd { margin: 0; }
+
+/* ---------- Galeri di halaman detail ---------- */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1rem;
+  margin-block: 1rem 1.5rem;
+}
+
+.gallery-item {
+  background: var(--color-paper);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.gallery-item img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.gallery-item__body { padding: 0.7rem 0.9rem; font-size: 0.85rem; }
+.gallery-item__credit { color: var(--color-ink-soft); font-size: 0.78rem; margin-top: 0.25rem; }
+
+/* ---------- Daftar sumber ---------- */
+.source-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.source-item {
+  background: var(--color-paper);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-sm);
+  padding: 0.75rem 1rem;
+  font-size: 0.9rem;
+}
+
+.source-item .source-title { font-weight: 600; }
+.source-item .source-meta { color: var(--color-ink-soft); font-size: 0.82rem; }
+
+/* ---------- Hasil pencarian ---------- */
+.result-list { display: flex; flex-direction: column; gap: 1rem; margin-bottom: 1.5rem; }
+
+.result-item {
+  display: grid;
+  gap: 0.9rem;
+  background: var(--color-paper);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+  padding: 1rem 1.1rem;
+}
+
+@media (min-width: 640px) { .result-item { grid-template-columns: 110px 1fr; } }
+
+.result-item__thumb {
+  aspect-ratio: 1;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: var(--color-gold-soft);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.result-item__thumb img { width: 100%; height: 100%; object-fit: cover; }
+.result-item__thumb span { font-family: var(--font-heading); font-size: 1.6rem; opacity: 0.5; }
+
+.result-item__title { margin: 0; font-size: 1.05rem; }
+.result-item__title a { text-decoration: none; color: inherit; }
+.result-item__title a:hover { color: var(--color-primary); }
+
+.result-item__snippet { margin: 0.3rem 0 0.4rem; font-size: 0.92rem; color: var(--color-ink-soft); }
+.result-item__meta { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+
+/* ---------- Kartu warisan (badge jenis) ---------- */
+.badge--kind { background: var(--color-primary-soft); color: var(--color-primary-dark); }
+
+/* ---------- Fakta singkat di bawah isi artikel ---------- */
+.quick-facts {
+  margin-block: 1.5rem;
+  padding: 1rem 1.1rem;
+  background: var(--color-gold-soft);
+  border-radius: var(--radius);
+}
+
+.quick-facts__title {
+  margin: 0 0 0.6rem;
+  font-size: 0.95rem;
+  color: var(--color-primary-dark);
+}
+
+.quick-facts__grid {
+  margin: 0;
+  display: grid;
+  gap: 0.4rem 1.2rem;
+}
+
+@media (min-width: 640px) {
+  .quick-facts__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.quick-facts__grid > div { display: flex; gap: 0.45rem; font-size: 0.9rem; }
+.quick-facts__grid dt { font-weight: 700; white-space: nowrap; color: var(--color-primary-dark); }
+.quick-facts__grid dd { margin: 0; }
+
+/* ---------- Fitur AI ringkas di bawah deskripsi entri ---------- */
+.ai-inline {
+  margin-block: 1.5rem;
+  padding: 1.1rem 1.25rem;
+  background: var(--color-paper);
+  border: 1px solid var(--color-gold);
+  border-left: 4px solid var(--color-gold-dark);
+  border-radius: var(--radius);
+}
+
+.ai-inline__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.ai-inline__title {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.ai-inline__intro {
+  margin: 0.4rem 0 0.8rem;
+  font-size: 0.9rem;
+  color: var(--color-ink-soft);
+}
+
+.ai-inline__form { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.ai-inline__form .input { flex: 1 1 240px; }
+
+.ai-inline__answer {
+  margin-top: 0.8rem;
+  font-size: 0.93rem;
+  line-height: 1.7;
+}
+
+.ai-inline__answer p { margin: 0.4rem 0; }
+.ai-inline__answer ul { margin: 0.3rem 0 0.3rem 1.2rem; }
+.ai-inline__answer .chat-sources { font-size: 0.84rem; color: var(--color-ink-soft); }

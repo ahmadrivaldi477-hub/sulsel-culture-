@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ilustrasi placeholder perahu Pinisi">
+  <rect width="800" height="600" fill="#f2e7cd"/>
+  <rect y="420" width="800" height="180" fill="#bcd4e6"/>
+  <path d="M120 420c40 50 480 50 560 0z" fill="#7c2128"/>
+  <rect x="260" y="200" width="8" height="220" fill="#241f1c"/>
+  <rect x="460" y="230" width="8" height="190" fill="#241f1c"/>
+  <path d="M268 220l120 180H268z" fill="#fffdf8" stroke="#c99a2e" stroke-width="4"/>
+  <path d="M468 250l100 150H468z" fill="#fffdf8" stroke="#c99a2e" stroke-width="4"/>
+  <path d="M150 470h60M280 500h70M450 470h60M600 500h50" stroke="#5c534e" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+  <text x="400" y="80" text-anchor="middle" font-family="sans-serif" font-size="34" font-weight="bold" fill="#7c2128">Perahu Pinisi</text>
+  <text x="400" y="575" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#5c534e">Ilustrasi placeholder buatan Kelompok 2 — ganti dengan foto asli berlisensi</text>
+</svg>
